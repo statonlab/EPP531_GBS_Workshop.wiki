@@ -1,0 +1,103 @@
+# Welcome to the EPP531_GBS_Workshop wiki!
+The purpose of this wiki page is to provide a resource for students and instructors for the Genotype by Sequencing Workshop.
+
+Catalog Information: EPP 531
+
+Dates: May 23rd-27th, 9 am to 11:30 am
+
+Location: Ag Campus, PBB 160
+
+For registered students, please review the syllabus, which contains important information on **attendance and grading.**
+
+## Modality - Zoom/Videos
+We will host recordings of all classes for anyone who is unable to attend class or wishes to review the material at a later time. The recordings of the classes will be posted below.
+
+## Introduction
+This one-credit course meets for a single week. The overall goal of this section is to teach the importance of Genotyping by Sequencing analysis. Students will learn what GBS is, how to design a GBS analysis, how to go from reads to SNP data, and how to contextualize the SNP data.
+
+## Prerequisites
+Proficiency in using the command line is required to get the most out of this course. We strongly recommend having taken our [RNASeq Workshop](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) prior to registering for this course.
+
+**Students are responsible for bringing their laptops to class each day.**
+
+## Software
+We will use the following software in this class to process mRNA reads. While we picked what we consider to be respected community standards, each step of the pipeline has many viable alternatives, as we will discuss during the class.
+
+* [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - Examine read quality metrics
+* [Skewer](https://github.com/relipmoc/skewer) - Trim adapters and low quality bases from reads
+* [BWA](http://bio-bwa.sourceforge.net/) - Align DNA reads to a reference genome
+* [samtools](http://www.htslib.org/) - Manipulate sam/bam files, light weight alignment viewer
+* [IGV](https://www.broadinstitute.org/igv/) - Sophisticated alignment viewer
+* [Picard](https://broadinstitute.github.io/picard/) - Manipulate VCF format files
+* [GATK](https://gatk.broadinstitute.org/hc/en-us) - Identify sequence variation in germline DNA data
+* [SnpEff](https://pcingola.github.io/SnpEff/) - Annotate sequence variation and predict functional impact
+
+## Instructors
+This course has been designed and will be taught by a group of students, staff, and faculty at UT:
+* [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
+* Matthew Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
+* Lav Yadav, Postdoctoral Scholar, Entomology and Plant Pathology
+* Tara Rickman, Research Associate, Entomology and Plant Pathology
+* Beant Kapoor, PhD student in Entomology and Plant Pathology
+* Trinity Hamm, PhD student in Entomology and Plant Pathology
+
+
+## Code of Conduct
+We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to others. Any concerns should be emailed directly to Meg Staton.
+
+## Course data
+
+
+## Schedule
+
+### Day 1: Monday, May 23
+
+9:00 - Introduction and UTIACR Orientation (Matt)
+9:30 - Slides - Intro to GBS and SNP Calling (Matt, Lav)
+10:15 - Break
+10:30 - Slides - Quality Assessment and Trimming (Beant, Trinity)
+11:00 - Lab - Quality Assessment and Trimming
+
+---
+
+### Day 2: Tuesday, May 24
+
+9:00 - Alignment (BWA; Beant, Trinity), STACKs 
+Discuss differences between RNA and DNA reads, and how alignment programs for each will differ.
+9:30 - Lab - BWA Alignment
+As reads map, discuss SAM/BAM Formats
+Mapping Statistics - BWA’s stats are not 100% accurate; how can you better determine their accuracy? How does BWA handle multi-mapping?
+10:00 - “For” looping - scaling up scripts, and how to run jobs without using more resources than needed. (Matt)
+10:30 - Slides - IGV (Beant)
+11:00 - Lab - IGV - Discuss SNPs and Heterozygosity on IGV’s terms
+HW: Each student assigned a read set they need to trim and map and obtain mapping statistics, IGV screenshot. 
+
+---
+
+### Day 3: Wednesday, May 25
+
+9:00 - PicardTools/GATK Part 1: Introduction to Statistics (Matt, Tara, Lav)
+GATK Workshops? Get an idea of what others are teaching, what is important
+10:30 - Lab - First Steps
+11:00 - Introduction to VCF/GVCF Format
+
+---
+
+### Day 4: Thursday, May 26
+
+9:00 - PicardTools/GATK Part 2: Variant Calling and Filtering (Matt, Tara, Lav)
+10:30 - Lab - Variant Calling
+11:00 - Troy - lcWGS and Imputation
+HW: Run assigned read set through GATK
+
+---
+
+### Day 5: Friday, May 27
+
+9:00 - Downstream Analyses (GWAS and QTLs) (Lav, Tara)
+9:30 - SnpEff - Impact of variation on gene expression (Matt)
+10:00 - Lab - SnpEff
+HW: Run assigned read set through SnpEff
+
+---
+
