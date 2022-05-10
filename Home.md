@@ -88,9 +88,9 @@ Goals:
 * Discuss common software used for SNP calling (GATK) and filtering of SNP call sets in VCF format (PicardTools).
 
    * Cover statistics related to false positives/ false negatives
-* Lab: Perform SNP calling and filtering pipeline on the dataset used thus far.
 
-   * Using the GATK pipeline, perform SNP calling and filter the resulting VCF file using PicardTools.
+* Review the file format of VCF/GVCF files and how to interpret the data stored in each column.
+
 
 |**Material**|**Instructor**|
 |:-|:-|
@@ -101,6 +101,10 @@ Goals:
 ---
 
 ### Day 4: Thursday, May 26
+
+* Lab: Perform SNP calling and filtering pipeline on the dataset used thus far.
+
+   * Using the GATK pipeline, perform SNP calling and filter the resulting VCF file using PicardTools.
 
 |**Material**|**Instructor**|
 |:-|:-|
