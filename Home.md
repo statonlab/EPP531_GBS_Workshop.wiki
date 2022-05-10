@@ -52,51 +52,66 @@ We value the participation of every member of the scientific community and want 
 
 ### Day 1: Monday, May 23
 
-9:00 - Introduction and UTIACR Orientation (Matt)
-9:30 - Slides - Intro to GBS and SNP Calling (Matt, Lav)
-10:15 - Break
-10:30 - Slides - Quality Assessment and Trimming (Beant, Trinity)
-11:00 - Lab - Quality Assessment and Trimming
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00 - Introduction and UTIACR Orientation|Matt|
+|9:30 - Slides - Intro to GBS and SNP Calling|Matt, Lav|
+|10:15 - Break||
+|10:30 - Slides - Quality Assessment and Trimming|Beant|
+|11:00 - Lab - Quality Assessment and Trimming|Beant|
 
 ---
 
 ### Day 2: Tuesday, May 24
 
-9:00 - Alignment (BWA; Beant, Trinity), STACKs 
-Discuss differences between RNA and DNA reads, and how alignment programs for each will differ.
-9:30 - Lab - BWA Alignment
-As reads map, discuss SAM/BAM Formats
-Mapping Statistics - BWA’s stats are not 100% accurate; how can you better determine their accuracy? How does BWA handle multi-mapping?
-10:00 - “For” looping - scaling up scripts, and how to run jobs without using more resources than needed. (Matt)
-10:30 - Slides - IGV (Beant)
-11:00 - Lab - IGV - Discuss SNPs and Heterozygosity on IGV’s terms
+Goals:
+* Discuss differences between RNA and DNA reads, and how alignment programs for each will differ.
+* Discuss SAM/BAM formats, and focus on mapping statistics. Specifically, how does BWA handle multi-mapping reads?
+* Learn how to run multiple jobs at once without using more resources than needed.
+* Discuss SNPs and Heterozygosity on IGV’s terms.
+
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00 - Alignment (BWA), STACKs|Beant|
+|9:30 - Lab - BWA Alignment|Beant|
+|10:00 - “For” looping - scaling up scripts|Matt|
+|10:30 - Slides - IGV|Beant|
+|11:00 - Lab - IGV|Beant|
+
 HW: Each student assigned a read set they need to trim and map and obtain mapping statistics, IGV screenshot. 
 
 ---
 
 ### Day 3: Wednesday, May 25
 
-9:00 - PicardTools/GATK Part 1: Introduction to Statistics (Matt, Tara, Lav)
-GATK Workshops? Get an idea of what others are teaching, what is important
-10:30 - Lab - First Steps
-11:00 - Introduction to VCF/GVCF Format
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00 - PicardTools/GATK Part 1: Introduction to Statistics|Matt, Tara, Lav|
+|10:30 - Lab - First Steps|Tara and Lav|
+|11:00 - Introduction to VCF/GVCF Format|Matt and Tara|
 
 ---
 
 ### Day 4: Thursday, May 26
 
-9:00 - PicardTools/GATK Part 2: Variant Calling and Filtering (Matt, Tara, Lav)
-10:30 - Lab - Variant Calling
-11:00 - Troy - lcWGS and Imputation
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00 - PicardTools/GATK Part 2: Variant Calling and Filtering|Matt, Tara, Lav|
+|10:30 - Lab - Variant Calling|Lav and Matt|
+|11:00 - lcWGS and Imputation|Troy|
+
 HW: Run assigned read set through GATK
 
 ---
 
 ### Day 5: Friday, May 27
 
-9:00 - Downstream Analyses (GWAS and QTLs) (Lav, Tara)
-9:30 - SnpEff - Impact of variation on gene expression (Matt)
-10:00 - Lab - SnpEff
+|**Material**|**Instructor**|
+|:-|:-|
+|9:00 - Downstream Analyses (GWAS and QTLs)|Lav, Tara|
+|9:30 - SnpEff - Impact of variation on gene expression|Matt|
+|10:00 - Lab - SnpEff|Matt|
+
 HW: Run assigned read set through SnpEff
 
 ---
