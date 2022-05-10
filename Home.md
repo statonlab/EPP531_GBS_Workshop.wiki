@@ -84,6 +84,14 @@ HW: Each student assigned a read set they need to trim and map and obtain mappin
 
 ### Day 3: Wednesday, May 25
 
+Goals:
+* Discuss common software used for SNP calling (GATK) and filtering of SNP call sets in VCF format (PicardTools).
+
+   * Cover statistics related to false positives/ false negatives
+* Lab: Perform SNP calling and filtering pipeline on the dataset used thus far.
+
+   * Using the GATK pipeline, perform SNP calling and filter the resulting VCF file using PicardTools.
+
 |**Material**|**Instructor**|
 |:-|:-|
 |9:00 - PicardTools/GATK Part 1: Introduction to Statistics|Matt, Tara, Lav|
