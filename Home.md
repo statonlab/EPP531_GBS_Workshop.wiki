@@ -94,7 +94,7 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00 - PicardTools/GATK Part 1: Introduction to Statistics|Matt, Tara, Lav|
+|9:00 - Slides - PicardTools/GATK Part 1: Introduction to Statistics|Matt, Tara, Lav|
 |10:30 - Lab - First Steps|Tara and Lav|
 |11:00 - [Slides - Introduction to VCF/GVCF Format](https://docs.google.com/presentation/d/1ddfxQdLbh2T5BpsY_rB93EE6Pgntws0c/edit#slide=id.p1) |Matt and Tara|
 
@@ -104,11 +104,11 @@ Goals:
 
 * Lab: Perform SNP calling and filtering pipeline on the dataset used thus far.
 
-   * Using the GATK pipeline, perform SNP calling and filter the resulting VCF file using PicardTools.
+   * Using PicardTools to mark duplicates and sort the alignments prior to the GATK pipeline for SNP calling and filtering
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00 - PicardTools/GATK Part 2: Variant Calling and Filtering|Matt, Tara, Lav|
+|9:00 - Slides - PicardTools/GATK Part 2: Variant Calling and Filtering|Matt, Tara, Lav|
 |10:30 - Lab - Variant Calling|Lav and Matt|
 |11:00 - lcWGS and Imputation|Troy|
 
