@@ -104,7 +104,7 @@ Goals:
 
 * Lab: Perform SNP calling and filtering pipeline on the dataset used thus far.
 
-   * Using PicardTools to mark duplicates and sort the alignments prior to the GATK pipeline for SNP calling and filtering
+   * Using PicardTools and GATK pipeline for SNP calling and filtering
 
 |**Material**|**Instructor**|
 |:-|:-|
