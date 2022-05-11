@@ -94,7 +94,7 @@ Goals:
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00 - Slides - PicardTools/GATK Part 1: Introduction to Statistics|Matt, Tara, Lav|
+|9:00 - [Slides - PicardTools/GATK Part 1: Introduction to Statistics](https://docs.google.com/presentation/d/1VGPrT8kGzOlolB1niUf-zV5N4t-rCY-0/edit#slide=id.p1) |Matt, Tara, Lav|
 |10:30 - Lab - First Steps|Tara and Lav|
 |11:00 - [Slides - Introduction to VCF/GVCF Format](https://docs.google.com/presentation/d/1ddfxQdLbh2T5BpsY_rB93EE6Pgntws0c/edit#slide=id.p1) |Matt and Tara|
 
