@@ -4,6 +4,9 @@
 ```
 mkdir 2_Alignment_filter
 cd 2_Alignment_filter
+# To load Java for Picard Tools
+spack load /3gzrtef
+spack load samtools
 ```
 ## Step 2: Remove and Sort Duplicates
 GATK4 has a combined tool to mark and sort duplicates called MarkDuplicateSpark tool. The sorts and marks duplicates based on query name and is different from Picard MarkDuplicate tool as it is coordinate sorted. 
@@ -14,8 +17,8 @@ Input: Aligned .sam file from BWA Step
 Output: sorted and duplicate removed .bam file
 
 ```
-gatk \        
-MarkDuplicatesSpark \
+/pickett_centaur/software/gatk-4.2.6.1/gatk \        
+    MarkDuplicatesSpark \
         -I Sample_aligned_reads.sam \
         -M Sample_metrics_dup.txt \
         -O Sample_sorted_dup_reads.bam
@@ -30,14 +33,14 @@ Input: sorted_dup_reads.bam; Reference Genome
 Output: Merices Datafile and Histogram
 
 ```
-java -jar picard.jar \
-        CollectAlignmentSummaryMetrics \
+java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
+    CollectAlignmentSummaryMetrics \
         R=Reference.fa \
         I=Sample_sorted_dup_reads.bam \
         O=Sample_Alignment_metrics.txt
 
 java -jar picard.jar \
-CollectInsertSizeMetrics \
+    CollectInsertSizeMetrics \
         INPUT=Sample_sorted_dup_reads.bam \
         OUTPUT=Sample_Insert_metrics.txt \
         HISTOGRAM_FILE=Sample_Histo_insert_size.pdf
