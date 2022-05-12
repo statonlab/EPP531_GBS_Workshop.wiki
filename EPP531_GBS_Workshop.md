@@ -39,7 +39,7 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
         I=Sample_sorted_dup_reads.bam \
         O=Sample_Alignment_metrics.txt
 
-java -jar picard.jar \
+java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
     CollectInsertSizeMetrics \
         INPUT=Sample_sorted_dup_reads.bam \
         OUTPUT=Sample_Insert_metrics.txt \
