@@ -12,6 +12,7 @@ ln -s Sample_sorted_dup_reads.bam
 ```
 
 ## Step 2: Calling Variant
+The first time we call variants to use it as an input for "Base Recalibration"
 Usage:
 
 Input: Sample_sorted_dup_reads.bam; Reference Genome
@@ -26,6 +27,7 @@ Output: Variant_raw.vcf
 ```
 
 ## Step 3: Extracting SNPs and Indels
+Separate out Indels and SNPs for further processing 
 Usage:
 
 Input: Variant_raw.vcf; Reference Genome
@@ -48,6 +50,7 @@ Output: SNP_raw.vcf, Indel_raw.vcf
 ```
 
 ## Step 4: Filter SNPs and Indels
+The filter parameters used here are default recommended by Broad Institute. 
 Usage:
 
 Input: SNP_raw.vcf; Indel_raw.vcf; Reference Genome
@@ -77,6 +80,7 @@ Output: SNP_filtered.vcf, Indel_filtered.vcf
 ```
 
 ## Step 5: Remove Filtered Variants
+Only Keep variants that passed our filter.
 Usage:
 
 Input: SNP_filtered.vcf, Indel_filtered.vcf
@@ -96,6 +100,7 @@ Output: BR_SNP_filtered.vcf, BR_Indel_filtered.vcf
 ```
 
 ## Step 6: Base Recalibration
+Recalibrate Base quality predicted by the sequencing machine.
 Usage:
 
 Input: BR_SNP_filtered.vcf; BR_Indel_filtered.vcf; Reference Genome; Sample_sorted_dup_reads.bam
@@ -111,6 +116,7 @@ Output: Recalibration_data.table
         -O Recalibration_data.table
 ```
 ## Step 7: Apply Base Recalibration
+Recalibrate BAM file for variant calling
 Usage:
 
 Input: Recalibration_data.table; Reference Genome; Sample_sorted_dup_reads.bam
