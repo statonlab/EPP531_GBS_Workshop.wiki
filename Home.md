@@ -109,7 +109,7 @@ Goals:
 |**Material**|**Instructor**|
 |:-|:-|
 |9:00 - Slides - PicardTools/GATK Part 2: Variant Calling and Filtering|Matt, Tara, Lav|
-|10:30 - Lab - Variant Calling|Lav and Matt|
+|10:30 - [Lab - Variant Calling](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/EPP531_GBS_Workshop:-Day-4)|Lav and Matt|
 |11:00 - lcWGS and Imputation|Troy|
 
 HW: Run assigned read set through GATK
