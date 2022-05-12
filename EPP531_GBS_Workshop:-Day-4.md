@@ -13,7 +13,9 @@ ln -s Sample_sorted_dup_reads.bam
 
 ## Step 2: Calling Variant
 Usage:
+
 Input: Sample_sorted_dup_reads.bam; Reference Genome
+
 Output: Variant_raw.vcf
 
 ```
@@ -25,7 +27,9 @@ Output: Variant_raw.vcf
 
 ## Step 3: Extracting SNPs and Indels
 Usage:
+
 Input: Variant_raw.vcf; Reference Genome
+
 Output: SNP_raw.vcf, Indel_raw.vcf
 
 ```
@@ -45,7 +49,9 @@ Output: SNP_raw.vcf, Indel_raw.vcf
 
 ## Step 4: Filter SNPs and Indels
 Usage:
+
 Input: SNP_raw.vcf; Indel_raw.vcf; Reference Genome
+
 Output: SNP_filtered.vcf, Indel_filtered.vcf
 
 ```
@@ -72,7 +78,9 @@ Output: SNP_filtered.vcf, Indel_filtered.vcf
 
 ## Step 5: Remove Filtered Variants
 Usage:
+
 Input: SNP_filtered.vcf, Indel_filtered.vcf
+
 Output: BR_SNP_filtered.vcf, BR_Indel_filtered.vcf
 
 ```
@@ -89,7 +97,9 @@ Output: BR_SNP_filtered.vcf, BR_Indel_filtered.vcf
 
 ## Step 6: Base Recalibration
 Usage:
+
 Input: BR_SNP_filtered.vcf; BR_Indel_filtered.vcf; Reference Genome; Sample_sorted_dup_reads.bam
+
 Output: Recalibration_data.table
 
 ```
@@ -102,7 +112,9 @@ Output: Recalibration_data.table
 ```
 ## Step 7: Apply Base Recalibration
 Usage:
+
 Input: Recalibration_data.table; Reference Genome; Sample_sorted_dup_reads.bam
+
 Output: BR_reads.bam
 
 ```
@@ -115,7 +127,9 @@ Output: BR_reads.bam
 
 ## Step 8: Variant Calling
 Usage:
+
 Input: BR_reads.bam; Reference Genome
+
 Output: BR_Variant_raw.vcf
 
 ```
@@ -127,7 +141,9 @@ Output: BR_Variant_raw.vcf
 
 ## Step 9: Re-extract SNPs and Indels
 Usage:
+
 Input: BR_Variant_raw.vcf; Reference Genome
+
 Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
 
 ```
@@ -145,7 +161,9 @@ Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
 
 ## Step 10: Re-filter SNPs and Indels
 Usage:
+
 Input: BR_SNP_raw.vcf; BR_Indels_raw.vcf; Reference Genome
+
 Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
 
 ```
@@ -169,4 +187,4 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
         -filter-name "SOR_filter" -filter "SOR > 10.0"
 ```
 
-Step 11: SnpEff (Day 5)
+## Step 11: SnpEff (Day 5)
