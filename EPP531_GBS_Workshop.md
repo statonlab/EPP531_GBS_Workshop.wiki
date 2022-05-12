@@ -8,10 +8,10 @@ Tool: GATK4 MarkDuplicatesSpark
 Input: Aligned .sam file from BWA Step
 Output: sorted and duplicate removed .bam file
 
-'''
+```
 gatk \        
 MarkDuplicatesSpark \
         -I aligned_reads.sam \
         -M metrics_dup.txt \
         -O sorted_dup_reads.bam
-'''
+```
