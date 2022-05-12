@@ -4,6 +4,7 @@
 ```
 mkdir 2_Alignment_filter
 cd 2_Alignment_filter
+
 # To load Java for Picard Tools
 spack load /3gzrtef
 spack load samtools
