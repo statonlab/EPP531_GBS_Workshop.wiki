@@ -1,6 +1,6 @@
-Day 3: SAM File Filtering Lab
+# Day 3: SAM File Filtering Lab
 
-Step 1: Remove and Sort Duplicates
+## Step 1: Remove and Sort Duplicates
 GATK4 has a combined tool to mark and sort duplicates called MarkDuplicateSpark tool. The sorts and marks duplicates based on query name and is different from Picard MarkDuplicate tool as it is coordinate sorted. 
 
 Usage:
