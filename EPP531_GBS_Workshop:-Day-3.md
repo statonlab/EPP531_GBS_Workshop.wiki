@@ -13,6 +13,7 @@ spack load samtools
 GATK4 has a combined tool to mark and sort duplicates called MarkDuplicateSpark tool. The sorts and marks duplicates based on query name and is different from Picard MarkDuplicate tool as it is coordinate sorted. 
 
 Usage:
+
 Tool: GATK4 MarkDuplicatesSpark
 
 Input: Aligned .sam file from BWA Step
@@ -31,6 +32,7 @@ Output: sorted and duplicate removed .bam file
 Here, we will use the .bam file generated in above step and the Reference Genome used in BWA step to generate alignment and insert size metrices.
 
 Usage:
+
 Tools: Picard Tools, Samtools
 
 Input: sorted_dup_reads.bam; Reference Genome
