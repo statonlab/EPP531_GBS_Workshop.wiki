@@ -1,6 +1,11 @@
 # Day 3: SAM File Filtering Lab
 
-## Step 1: Remove and Sort Duplicates
+Step 1: Make Alignment Filtering Directory
+```
+mkdir 2_Alignment_filter
+cd 2_Alignment_filter
+```
+## Step 2: Remove and Sort Duplicates
 GATK4 has a combined tool to mark and sort duplicates called MarkDuplicateSpark tool. The sorts and marks duplicates based on query name and is different from Picard MarkDuplicate tool as it is coordinate sorted. 
 
 Usage:
@@ -16,7 +21,7 @@ MarkDuplicatesSpark \
         -O Sample_sorted_dup_reads.bam
 ```
 
-Step 2: Alignment Metrices Using Picard
+## Step 3: Alignment Metrices Using Picard
 Here, we will use the .bam file generated in above step and the Reference Genome used in BWA step to generate alignment and insert size metrices.
 
 Usage:
