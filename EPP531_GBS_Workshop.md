@@ -1,6 +1,6 @@
 # Day 3: SAM File Filtering Lab
 
-Step 1: Make Alignment Filtering Directory
+## Step 1: Make Alignment Filtering Directory
 ```
 mkdir 2_Alignment_filter
 cd 2_Alignment_filter
