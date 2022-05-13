@@ -120,7 +120,7 @@ HW: Run assigned read set through GATK
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00 - Downstream Analyses (GWAS and QTLs)|Lav, Tara|
+|9:00 - [Slides - Downstream Analyses (GWAS and QTLs)](https://docs.google.com/presentation/d/11ggA3GmN4jK0FQF2PxoWtuUbc9XFo2Of/edit#slide=id.p3) |Lav, Tara|
 |9:30 - SnpEff - Impact of variation on gene expression|Matt|
 |10:00 - Lab - SnpEff|Matt|
 
