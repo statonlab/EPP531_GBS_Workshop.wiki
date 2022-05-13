@@ -54,8 +54,8 @@ We value the participation of every member of the scientific community and want 
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00 - Introduction and UTIACR Orientation|Matt|
-|9:30 - Slides - Intro to GBS and SNP Calling|Matt, Lav|
+|9:00 - Introduction and [UTIACR Orientation](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing)|Matt|
+|9:30 - [Slides - Intro to GBS and SNP Calling](https://docs.google.com/presentation/d/1qNm-qDBcjEY60IHxf6MTPGeP-Dsnygw7ZzjcMtMcvU8/edit?usp=sharing)|Matt, Lav|
 |10:15 - Break||
 |10:30 - Slides - Quality Assessment and Trimming|Beant|
 |11:00 - Lab - Quality Assessment and Trimming|Beant|
@@ -74,7 +74,7 @@ Goals:
 |:-|:-|
 |9:00 - Alignment (BWA), STACKs|Beant|
 |9:30 - Lab - BWA Alignment|Beant|
-|10:00 - “For” looping - scaling up scripts|Matt|
+|10:00 - [Slides - “For” looping - scaling up scripts](https://docs.google.com/presentation/d/12k3f6-RaOhZfDiu3gJ7ANfso1yNgz3rEgD-oOW5tcOw/edit?usp=sharing)|Matt|
 |10:30 - Slides - IGV|Beant|
 |11:00 - Lab - IGV|Beant|
 
@@ -121,7 +121,7 @@ HW: Run assigned read set through GATK
 |**Material**|**Instructor**|
 |:-|:-|
 |9:00 - [Slides - Downstream Analyses (GWAS and QTLs)](https://docs.google.com/presentation/d/11ggA3GmN4jK0FQF2PxoWtuUbc9XFo2Of/edit#slide=id.p3) |Lav, Tara|
-|9:30 - SnpEff - Impact of variation on gene expression|Matt|
+|9:30 - [Slides - SnpEff Variant Annotation](https://docs.google.com/presentation/d/1bVDe6s7CSHucpqE1p5aWsn9lQfA3Wvkra1_bIa9puaQ/edit?usp=sharing)|Matt|
 |10:00 - Lab - SnpEff|Matt|
 
 HW: Run assigned read set through SnpEff
