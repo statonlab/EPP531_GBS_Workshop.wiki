@@ -75,8 +75,8 @@ Goals:
 |9:00 - [Slides](https://docs.google.com/presentation/d/1GdgsHL_8bT77sRGMhxaHl7mpaZbAtXd3/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) Alignment (BWA), STACKs|Beant|
 |9:30 - Lab - BWA Alignment|Beant|
 |10:00 - [Slides - “For” looping - scaling up scripts](https://docs.google.com/presentation/d/12k3f6-RaOhZfDiu3gJ7ANfso1yNgz3rEgD-oOW5tcOw/edit?usp=sharing)|Matt|
-|10:30 - Slides - IGV|Beant|
-|11:00 - Lab - IGV|Beant|
+|10:30 - Slides - IGV|Matt|
+|11:00 - Lab - IGV|Matt|
 
 HW: Each student assigned a read set they need to trim and map and obtain mapping statistics, IGV screenshot. 
 
