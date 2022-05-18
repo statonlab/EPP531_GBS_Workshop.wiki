@@ -1,4 +1,4 @@
-# Welcome to the EPP531 GBS Workshop wiki! (May 2022)
+# Welcome to the EPP531 GBS Workshop (May 2022)
 The purpose of this wiki page is to provide a resource for students and instructors for the Genotype by Sequencing Workshop.
 
 Catalog Information: EPP 531
