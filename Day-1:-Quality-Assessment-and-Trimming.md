@@ -35,6 +35,18 @@ Now, we know where our raw data resides. We can create a soft link to that data 
 ```bash
 ln -s ../../../raw_data/Theobroma_cacao/*fastq .
 ```
-Let's run `fastqc` program - 
+Let's load fastqc program using Spack - 
+```bash
+spack load fastqc@0.11.9%gcc@8.4.1
+```
+You can check if the software has been loaded in your environment or not. Using this command - `fastqc -h` It should display the help page of the software. If it does, you are good to go! Now, make a new directory where results of our command will be stored.
+```bash
+mkdir results
+```
+Let's run the program now -
+```bash
+fastqc -o results -t 10 *fastq
+```
+
 
 
