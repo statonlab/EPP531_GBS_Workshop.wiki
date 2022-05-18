@@ -91,7 +91,7 @@ Please don't forget to change username and path to your file.
 
 We can see that mean sequence quality score is not that great. Therefore, we will resolve this issue using a program called Skewer.
 
-## 3. Running Skewer
+## 4. Running Skewer
 Skewer is a fast and accurate adapter trimmer for next-generation sequencing paired-end reads. It has several features such as detecting and removing adapter sequences, trimming sequences based on phred quality scores etc. Now, go to your personal analyses directory and make a new directory -
 ```
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
@@ -108,7 +108,7 @@ We will just work on the same two fastq files which we chose for quality inspect
 ```
 `SRR7774156-trimmed-pair1.fastq` and `SRR7774156-trimmed-pair2.fastq` are your 2 trimmed fastq files.
 
-## 4. Run fastqc on trimmed files
+## 5. Run fastqc on trimmed files
 Now that we have trimmed our sequence file, let's check it's quality using fastqc. So, go back to your personal directory and make a new directory -
 ```bash
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
