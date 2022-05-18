@@ -49,7 +49,7 @@ mkdir results
 ```
 Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one fastq file -
 ```bash
-fastqc -o results SRR7774156_1.fastq
+fastqc -t 2 -o results SRR7774156_1.fastq
 ```
 This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
 ```
@@ -103,9 +103,39 @@ Soft link the raw data files -
 ln -s ../../../raw_data/Theobroma_cacao/*fastq .
 ```
 We will just work on the same two fastq files which we chose for quality inspection. Skewer is installed locally on Centaur therefore, we won't have to use Spack to load it this time. Run Skewer like this -
+```bash
+/pickett_centaur/software/skewer/skewer -t 2 -l 50 -Q 20 SRR7774156* -o SRR7774156
 ```
-/pickett_centaur/software/skewer/skewer -t 2 -Q 20 SRR7774156* -o trimmed_seqs >& SRR7774156.trim_output
+`SRR7774156-trimmed-pair1.fastq` and `SRR7774156-trimmed-pair2.fastq` are your 2 trimmed fastq files.
+
+## 4. Run fastqc on trimmed files
+Now that we have trimmed our sequence file, let's check it's quality using fastqc. So, go back to your personal directory and make a new directory -
+```bash
+cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
+mkdir 4_fastqc_trimmed_seqs
+cd 4_quality_check_trimmed_seqs/
 ```
+Soft link the trimmed fastq files to this directory and run fastqc. Since, fastqc is already loaded, we don't have to load it again.
+```
+ln -s ../3_skewer/*trimmed.fastq .
+
+# make a results directory and run fastqc
+mkdir results
+fastqc -t 2 -o results *fastq
+```
+Output will be in the `results` directory. Go to that directory and run `multiqc` there. 
+```
+multiqc .
+```
+Rename the report to give it a better name.
+```
+mv multiqc_report.html SRR7774156_trimmed_multiqc.html
+```
+Copy this file to your computer and see how many sequences did we lose? Is the mean sequence quality graph better than raw read qc report?
+```
+scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/4_quality_check_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
+```
+
 
 
 
