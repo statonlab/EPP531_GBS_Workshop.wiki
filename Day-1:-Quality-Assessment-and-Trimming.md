@@ -43,10 +43,15 @@ You can check if the software has been loaded in your environment or not. Using 
 ```bash
 mkdir results
 ```
-Let's run the program now -
+Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one sample (2 fastq files - forward and reverse) -
 ```bash
-fastqc -o results -t 10 *fastq
+fastqc -o results SRR7774156*
 ```
+This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
+```
+scp "bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/SRR7774156*html" .
+```
+**NOTE** - Use your username and path to your results directory in the above command.
 
 
 
