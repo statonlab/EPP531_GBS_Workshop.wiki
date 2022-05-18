@@ -2,7 +2,7 @@
 
 ## Building a new database
 
-I have previously added the genome information for both the Lab samples and the Homework samples, but it is important to know how to add a new genome. The general guideline to add a new genome looks like this:
+I have previously added the genome information for both the Lab samples and the Homework samples, but it is important to know how to add a new genome. The general guideline to add a new genome to the `snpEff.config` file looks like this:
 
 ```
 <my_species>.genome : <my_species>
@@ -36,6 +36,12 @@ java -jar /pickett_centaur/software/snpEff/snpEff.jar build -gff3 -v Theobroma_c
 ```
 
 If successful, snpEff will save sequences for each chromosome in your sequence file.
+
+Alternatively, in the case of the fireant genome, the genome we used was already part of the SnpEff configuration file. Rather than going through the work we just did to add our version of the cacao genome, we can download the necessary files using the following command:
+
+```
+java -jar /pickett_centaur/software/snpEff/snpEff.jar download -v Solenopsis_invicta
+```
 
 ## Running SnpEff
 
