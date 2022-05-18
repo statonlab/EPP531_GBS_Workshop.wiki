@@ -43,15 +43,48 @@ You can check if the software has been loaded in your environment or not. Using 
 ```bash
 mkdir results
 ```
-Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one sample (2 fastq files - forward and reverse) -
+Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one fastq file -
 ```bash
-fastqc -o results SRR7774156*
+fastqc -o results SRR7774156_1.fastq
 ```
 This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
 ```
-scp "bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/SRR7774156*html" .
+scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/SRR7774156_1_fastqc.html .
 ```
-**NOTE** - Use your username and path to your results directory in the above command.
+**NOTE** - Use your username and path to your file in the above command.
+
+## 2. Task - run fastqc by yourself
+We ran fastqc on forward reads (SRR7774156_1.fastq). Your task is to run the same program on the reverse read (SRR7774156_2.fastq). Please let us know if you can run the program at this point.
+
+## 3. Running multiqc
+Now, you should have two `.html` files in your `results` directory - `SRR7774156_1_fastqc.html` and `SRR7774156_2_fastqc.html`. We can run one program called `multiqc`. It will aggregate the html files and present the results in a more presentable format. Let's go back to our analyses directories (`bkapoor` in my case) and make a new directory there. Keep separate directories for different analyses is a good practice.
+```bash
+cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
+mkdir 2_multiqc_raw_data
+cd 2_multiqc_raw_data
+```
+Soft link the fastqc `.html` files here -
+```bash
+ln -s ../1_fastqc_raw_data/results/*html .
+```
+Load `multiqc` module using spack - 
+```
+spack load py-multiqc@1.7%gcc@8.4.1
+```
+Run the program - 
+```
+multiqc .
+```
+It will create a report named `multiqc_report.html` every time it runs. Let's provide a better name to this file -
+```bash
+mv multiqc_report.html SRR7774156_multiqc.html
+```
+Again, copy this file to your computer and open it -
+```bash
+scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/2_multiqc_raw_data/SRR7774156_multiqc.html .
+```
+Please don't forget to change username and path to your file
+
 
 
 
