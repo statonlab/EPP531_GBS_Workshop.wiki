@@ -59,7 +59,7 @@ We value the participation of every member of the scientific community and want 
 |9:30 - [Slides - Intro to GBS and SNP Calling](https://docs.google.com/presentation/d/1qNm-qDBcjEY60IHxf6MTPGeP-Dsnygw7ZzjcMtMcvU8/edit?usp=sharing)|Matt, Lav|
 |10:15 - Break||
 |10:30 - Slides - Quality Assessment and Trimming|Beant|
-|11:00 - [Lab - Quality Assessment and Trimming](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1---Quality-Assessment-and-Trimming)|Beant|
+|11:00 - [Lab - Quality Assessment and Trimming](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1:-Quality-Assessment-and-Trimming)|Beant|
 
 ---
 
