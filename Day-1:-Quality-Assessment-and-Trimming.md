@@ -104,7 +104,7 @@ ln -s ../../../raw_data/Theobroma_cacao/*fastq .
 ```
 We will just work on the same two fastq files which we chose for quality inspection. Skewer is installed locally on Centaur therefore, we won't have to use Spack to load it this time. Run Skewer like this -
 ```
-/pickett_centaur/software/skewer/skewer -Q 10 SRR7774156* -o trimmed_seqs >& SRR7774156.trim_output
+/pickett_centaur/software/skewer/skewer -t 2 -Q 20 SRR7774156* -o trimmed_seqs >& SRR7774156.trim_output
 ```
 
 
