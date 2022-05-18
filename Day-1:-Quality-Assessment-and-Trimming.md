@@ -1,4 +1,4 @@
-Hello! and welcome to Day 1 of GBS workshop. In this lab, we will learn how to check quality of the GBS data, how to trim some bases, if necessary, and then checking the quality of the trimmed sequences.
+Hello and Welcome to Day 1 of GBS workshop! In this lab, we will learn how to check quality of the GBS data, how to trim some bases, if necessary, and then checking the quality of the trimmed sequences.
 
 GBS raw data have already been downloaded for you. Here is the NCBI link from where they were downloaded -    
 https://www.ncbi.nlm.nih.gov/bioproject/PRJNA486011   
@@ -67,9 +67,9 @@ cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
 mkdir 2_multiqc_raw_data
 cd 2_multiqc_raw_data
 ```
-Soft link the fastqc `.html` files here -
+Soft link the fastqc output files here -
 ```bash
-ln -s ../1_fastqc_raw_data/results/*html .
+ln -s ../1_fastqc_raw_data/results/* .
 ```
 Load `multiqc` module using spack - 
 ```
@@ -87,7 +87,25 @@ Again, copy this file to your computer and open it -
 ```bash
 scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/2_multiqc_raw_data/SRR7774156_multiqc.html .
 ```
-Please don't forget to change username and path to your file
+Please don't forget to change username and path to your file.
+
+We can see that mean sequence quality score is not that great. Therefore, we will resolve this issue using a program called Skewer.
+
+## 3. Running Skewer
+Skewer is a fast and accurate adapter trimmer for next-generation sequencing paired-end reads. It has several features such as detecting and removing adapter sequences, trimming sequences based on phred quality scores etc. Now, go to your personal analyses directory and make a new directory -
+```
+cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
+mkdir 3_skewer
+cd 3_skewer
+```
+Soft link the raw data files - 
+```
+ln -s ../../../raw_data/Theobroma_cacao/*fastq .
+```
+We will just work on the same two fastq files which we chose for quality inspection. Skewer is installed locally on Centaur therefore, we won't have to use Spack to load it this time. Run Skewer like this -
+```
+/pickett_centaur/software/skewer/skewer -Q 10 SRR7774156* -o trimmed_seqs >& SRR7774156.trim_output
+```
 
 
 
