@@ -27,3 +27,12 @@ Now, back up one directory and soft link our trimmed sequences from day 1.
 cd ..
 ln -s ../3_skewer/*trimmed*fastq .
 ```
+
+We are ready to run bwa now. Load it using Spack -
+```bash
+spack load bwa@0.7.17%gcc@8.4.1
+```
+Run command -
+```
+bwa mem -t 4 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq > SRR7774156_aln.sam
+```
