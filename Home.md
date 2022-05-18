@@ -1,4 +1,4 @@
-# Welcome to the EPP531_GBS_Workshop wiki!
+# Welcome to the EPP531 GBS Workshop wiki! (May 2022)
 The purpose of this wiki page is to provide a resource for students and instructors for the Genotype by Sequencing Workshop.
 
 Catalog Information: EPP 531
@@ -59,7 +59,7 @@ We value the participation of every member of the scientific community and want 
 |9:30 - [Slides - Intro to GBS and SNP Calling](https://docs.google.com/presentation/d/1qNm-qDBcjEY60IHxf6MTPGeP-Dsnygw7ZzjcMtMcvU8/edit?usp=sharing)|Matt, Lav|
 |10:15 - Break||
 |10:30 - Slides - Quality Assessment and Trimming|Beant|
-|11:00 - [Lab - Quality Assessment and Trimming](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/EPP531_GBS_Workshop:-Day-1)|Beant|
+|11:00 - [Lab - Quality Assessment and Trimming](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1---Quality-Assessment-and-Trimming)|Beant|
 
 ---
 
