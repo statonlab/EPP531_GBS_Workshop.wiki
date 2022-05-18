@@ -54,7 +54,7 @@ scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/
 **NOTE** - Use your username and path to your file in the above command.
 
 ## 2. Task - run fastqc by yourself
-We ran fastqc on forward reads (SRR7774156_1.fastq). Your task is to run the same program on the reverse read (SRR7774156_2.fastq). Please let us know if you can run the program at this point.
+We ran fastqc on forward reads (`SRR7774156_1.fastq`). Your task is to run the same program on the reverse read (`SRR7774156_2.fastq`).
 
 ## 3. Running multiqc
 Now, you should have two `.html` files in your `results` directory - `SRR7774156_1_fastqc.html` and `SRR7774156_2_fastqc.html`. We can run one program called `multiqc`. It will aggregate the html files and present the results in a more presentable format. Let's go back to our analyses directories (`bkapoor` in my case) and make a new directory there. Keep separate directories for different analyses is a good practice.
