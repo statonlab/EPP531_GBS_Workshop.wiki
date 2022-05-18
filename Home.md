@@ -74,7 +74,7 @@ Goals:
 |**Material**|**Instructor**|
 |:-|:-|
 |9:00 - [Slides](https://docs.google.com/presentation/d/1GdgsHL_8bT77sRGMhxaHl7mpaZbAtXd3/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) Alignment (BWA), STACKs|Beant|
-|9:30 - Lab - BWA Alignment|Beant|
+|9:30 - [Lab](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-2:-Align-sequences-using-BWA) - BWA Alignment|Beant|
 |10:00 - [Slides - “For” looping - scaling up scripts](https://docs.google.com/presentation/d/12k3f6-RaOhZfDiu3gJ7ANfso1yNgz3rEgD-oOW5tcOw/edit?usp=sharing)|Matt|
 |10:30 - [Slides - IGV](https://docs.google.com/presentation/d/1D3iVpS3HXmp13k3sLh2jZlCseLrFMTkT0anOGz8n84k/edit?usp=sharing)|Matt|
 |11:00 - [[Lab - IGV]]|Matt|
