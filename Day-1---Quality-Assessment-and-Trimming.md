@@ -9,3 +9,7 @@ Let's count the number of sequences using this command -
 ls -lh *fastq | wc -l
 ```
 So, there are 24 fastq sequences. That means we have 12 GBS samples (forward and reverse reads). `_1.fastq` means forward read and `_2.fastq` means reverse read.
+Usually, it's a good idea to check some of the files downloaded to make a sanity check. You can do that with this command -
+```
+head SRR7774156_1.fastq
+```
