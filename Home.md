@@ -31,6 +31,7 @@ We will use the following software in this class to process mRNA reads. While we
 * [Picard](https://broadinstitute.github.io/picard/) - Manipulate VCF format files
 * [GATK](https://gatk.broadinstitute.org/hc/en-us) - Identify sequence variation in germline DNA data
 * [SnpEff](https://pcingola.github.io/SnpEff/) - Annotate sequence variation and predict functional impact
+* [Stacks](https://catchenlab.life.illinois.edu/stacks/) - Call variants for samples without a reference
 
 ## Instructors
 This course has been designed and will be taught by a group of students, staff, and faculty at UT:
