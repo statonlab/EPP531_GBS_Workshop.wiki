@@ -1,6 +1,6 @@
 # Day 4: Variant Calling
 
-## Step 1: Make Alignment Filtering Directory
+## Step 1: Make Variant Calling Directory
 ```
 mkdir 7_Variant_calling
 cd 7_Variant_calling
