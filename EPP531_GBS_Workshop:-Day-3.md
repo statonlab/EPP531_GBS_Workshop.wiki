@@ -42,9 +42,9 @@ Output: Merices Datafile and Histogram
 ```
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
     CollectAlignmentSummaryMetrics \
-        R=Reference.fa \
-        I=Sample_sorted_dup_reads.bam \
-        O=Sample_Alignment_metrics.txt
+        REFERENCE=Reference.fa \
+        INPUT=Sample_sorted_dup_reads.bam \
+        OUTPUT=Sample_Alignment_metrics.txt
 
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
     CollectInsertSizeMetrics \
