@@ -2,8 +2,8 @@
 
 ## Step 1: Make Alignment Filtering Directory
 ```
-mkdir 3_Variant_calling
-cd 3_Variant_calling
+mkdir 7_Variant_calling
+cd 7_Variant_calling
 
 # To load Java for Picard Tools
 spack load /3gzrtef
