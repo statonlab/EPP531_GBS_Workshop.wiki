@@ -2,8 +2,8 @@
 
 ## Step 1: Make Alignment Filtering Directory
 ```
-mkdir 2_Alignment_filter
-cd 2_Alignment_filter
+mkdir 6_Alignment_filter
+cd 6_Alignment_filter
 
 # To load Java for Picard Tools
 spack load /3gzrtef
