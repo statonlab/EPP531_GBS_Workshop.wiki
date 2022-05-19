@@ -12,10 +12,10 @@ Let's count the number of fastq files using this command -
 ```
 ls -lh *subset.fastq | wc -l
 ```
-So, there are 24 fastq files. That means we have 12 GBS samples (forward and reverse reads). `_1.fastq` means forward read and `_2.fastq` means reverse read.
+So, there are 24 fastq files. That means we have 12 GBS samples (forward and reverse reads). `_1_subset.fastq` means forward read and `_2_subset.fastq` means reverse read.
 Usually, it's a good idea to check some of the files downloaded for sanity check. You can do that with this command -
 ```
-head SRR7774156_1.fastq
+head SRR7774156_1_subset.fastq
 ```
 Now, that we know that these really are GBS sequences, we are ready to our first analysis of this course. The very first that we should on any new data is the quality check. We will run a program called `fastqc`
 
@@ -49,11 +49,11 @@ mkdir results
 ```
 Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one fastq file -
 ```bash
-fastqc -t 2 -o results SRR7774156_1.fastq
+fastqc -t 2 -o results SRR7774156_1_subset.fastq
 ```
 This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
 ```
-scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/SRR7774156_1_fastqc.html .
+scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/SRR7774156_1_subset_fastqc.html .
 ```
 **NOTE** - Use your username and path to your file in the above command.
 
