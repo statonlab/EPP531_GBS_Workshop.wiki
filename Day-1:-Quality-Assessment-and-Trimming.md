@@ -10,7 +10,7 @@ These GBS sequences were used to analyze the population genomic structure of the
 ```
 Let's count the number of fastq files using this command -
 ```
-ls -lh *fastq | wc -l
+ls -lh *subset.fastq | wc -l
 ```
 So, there are 24 fastq files. That means we have 12 GBS samples (forward and reverse reads). `_1.fastq` means forward read and `_2.fastq` means reverse read.
 Usually, it's a good idea to check some of the files downloaded for sanity check. You can do that with this command -
@@ -37,7 +37,7 @@ cd 1_fastqc_raw_data
 ```
 Now, we know where our raw data resides. We can create a soft link to that data inside this directory - 
 ```bash
-ln -s ../../../raw_data/Theobroma_cacao/*fastq .
+ln -s ../../../raw_data/Theobroma_cacao/*subset.fastq .
 ```
 Let's load fastqc program using Spack - 
 ```bash
@@ -58,10 +58,10 @@ scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/
 **NOTE** - Use your username and path to your file in the above command.
 
 ## 2. Task - run fastqc by yourself
-We ran fastqc on forward reads (`SRR7774156_1.fastq`). Your task is to run the same program on the reverse read (`SRR7774156_2.fastq`).
+We ran fastqc on forward reads (`SRR7774156_1_subset.fastq`). Your task is to run the same program on the reverse read (`SRR7774156_2_subset.fastq`).
 
 ## 3. Running multiqc
-Now, you should have two `.html` files in your `results` directory - `SRR7774156_1_fastqc.html` and `SRR7774156_2_fastqc.html`. We can run one program called `multiqc`. It will aggregate the html files and present the results in a more presentable format. Let's go back to our analyses directories (`bkapoor` in my case) and make a new directory there. Keep separate directories for different analyses is a good practice.
+Now, you should have two `.html` files in your `results` directory - `SRR7774156_1_subset_fastqc.html` and `SRR7774156_2_subset_fastqc.html`. We can run one program called `multiqc`. It will aggregate the html files and present the results in a more presentable format. Let's go back to our personal analyses directories and make a new directory there. Keeping separate directories for different analyses is a good practice.
 ```bash
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
 mkdir 2_multiqc_raw_data
@@ -100,7 +100,7 @@ cd 3_skewer
 ```
 Soft link the raw data files - 
 ```
-ln -s ../../../raw_data/Theobroma_cacao/*fastq .
+ln -s ../../../raw_data/Theobroma_cacao/*subset.fastq .
 ```
 We will just work on the same two fastq files which we chose for quality inspection. Skewer is installed locally on Centaur therefore, we won't have to use Spack to load it this time. Run Skewer like this -
 ```bash
