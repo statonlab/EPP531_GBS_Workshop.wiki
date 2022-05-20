@@ -45,8 +45,6 @@ This course has been designed and will be taught by a group of students, staff, 
 ## Code of Conduct
 We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to others. Any concerns should be emailed directly to Meg Staton.
 
-## Course data
-
 
 ## Schedule
 
