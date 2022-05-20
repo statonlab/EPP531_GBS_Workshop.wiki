@@ -16,12 +16,12 @@ We will host recordings of all classes for anyone who is unable to attend class 
 This one-credit course meets for a single week. The overall goal of this section is to teach the importance of Genotyping by Sequencing analysis. Students will learn what GBS is, how to design a GBS analysis, how to go from reads to SNP data, and how to contextualize the SNP data.
 
 ## Prerequisites
-Proficiency in using the command line is required to get the most out of this course. We strongly recommend having taken our [RNASeq Workshop](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) prior to registering for this course.
+Proficiency in using the command line is required to get the most out of this course. We strongly recommend having taken our [RNASeq Workshop](https://github.com/statonlab/EPP_575_RNASeq_Workshop/wiki) prior to registering for this course or having other command line exposure.
 
 **Students are responsible for bringing their laptops to class each day.**
 
 ## Software
-We will use the following software in this class to process mRNA reads. While we picked what we consider to be respected community standards, each step of the pipeline has many viable alternatives, as we will discuss during the class.
+We will use the following software in this class to process reads. While we picked what we consider to be respected community standards, each step of the pipeline has many viable alternatives, as we will discuss during the class.
 
 * [FastQC](http://www.bioinformatics.babraham.ac.uk/projects/fastqc/) - Examine read quality metrics
 * [Skewer](https://github.com/relipmoc/skewer) - Trim adapters and low quality bases from reads
@@ -35,12 +35,11 @@ We will use the following software in this class to process mRNA reads. While we
 
 ## Instructors
 This course has been designed and will be taught by a group of students, staff, and faculty at UT:
-* [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Assistant Professor, Entomology and Plant Pathology
+* [Meg Staton](http://taes.utk.edu/dynamic/show_person.asp?which=6491), Associate Professor, Entomology and Plant Pathology
 * Matthew Huff, Research Associate in Bioinformatics, Entomology and Plant Pathology
 * Lav Yadav, Postdoctoral Scholar, Entomology and Plant Pathology
 * Tara Rickman, Research Associate, Entomology and Plant Pathology
 * Beant Kapoor, PhD student in Entomology and Plant Pathology
-* Trinity Hamm, PhD student in Entomology and Plant Pathology
 
 
 ## Code of Conduct
