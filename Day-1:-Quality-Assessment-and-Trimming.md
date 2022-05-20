@@ -106,6 +106,11 @@ We will just work on the same two fastq files which we chose for quality inspect
 ```bash
 /pickett_centaur/software/skewer/skewer -t 2 -l 50 -Q 20 SRR7774156* -o SRR7774156
 ```
+So, what do these parameters mean?  
+`-t` stands for number of threads used by this command
+`-l` stands for minimum length of sequence we want to keep in our analyses  
+`-Q` is the minimum mean quality score (Phred score) of the sequence  
+
 `SRR7774156-trimmed-pair1.fastq` and `SRR7774156-trimmed-pair2.fastq` are your 2 trimmed fastq files.
 
 ## 5. Run fastqc on trimmed files
