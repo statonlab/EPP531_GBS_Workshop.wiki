@@ -52,7 +52,7 @@ We value the participation of every member of the scientific community and want 
 
 |**Material**|**Instructor**|
 |:-|:-|
-|9:00 - Syllabus|Meg|
+|9:00 - [Syllabus](https://docs.google.com/document/d/1C1BvlK4PY7khxRTWcluJG3oecmOU3fXRhAho7Xg4Pnk/edit?usp=sharing)|Meg|
 |9:15 - Introduction and [UTIACR Orientation](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing)|Matt|
 |9:30 - [Slides - Intro to GBS and SNP Calling](https://docs.google.com/presentation/d/1qNm-qDBcjEY60IHxf6MTPGeP-Dsnygw7ZzjcMtMcvU8/edit?usp=sharing)|Matt, Lav|
 |10:15 - Break||
