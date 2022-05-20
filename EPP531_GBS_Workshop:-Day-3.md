@@ -1,5 +1,35 @@
 # Day 3: SAM File Filtering Lab
 
+## Pre-Processing: Add Read Groups to BAM file.
+
+```
+for f in *.bam
+do
+        e=$( basename $f | sed 's/_sorted.bam*//g' )
+        l=$(head -n1 /pickett_shared/teaching/EPP531_May2022/raw_data/Theobroma_cacao/${e}_1.fastq | cut -f 1 -d ' ')
+        echo "f $f"
+        echo "e $e"
+        echo "l $l"
+        
+	java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
+		AddOrReplaceReadGroups \
+		I=$f \
+		O=$f.fix \
+		RGSM=$e \
+		RGLB=$e \
+		RGPL=illumina \
+		RGPU=$l
+done
+
+rm -f *.bam
+rename .bam.fix .bam *.fix
+
+for f in `ls *.bam`
+do
+	samtools index $f
+done
+```
+
 ## Step 1: Make Alignment Filtering Directory
 ```
 mkdir 6_Alignment_filter
