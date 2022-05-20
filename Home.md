@@ -7,7 +7,7 @@ Dates: May 23rd-27th, 9 am to 11:30 am
 
 Location: Ag Campus, PBB 160
 
-For registered students, please review the syllabus, which contains important information on **attendance and grading.**
+For registered students, please review [the syllabus](https://docs.google.com/document/d/1C1BvlK4PY7khxRTWcluJG3oecmOU3fXRhAho7Xg4Pnk/edit?usp=sharing), which contains important information on **attendance and grading.**
 
 ## Modality - Zoom/Videos
 We will host recordings of all classes for anyone who is unable to attend class or wishes to review the material at a later time. The recordings of the classes will be posted below.
