@@ -7,7 +7,12 @@ cd 6_Alignment_filter
 
 # To load Java for Picard Tools
 spack load /3gzrtef
-spack load samtools
+
+# To load Samtools
+spack load /r67soln
+
+# Create a softlink of the BAM file
+ln -s /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/5_bwa/SRR7774156_sorted.bam
 ```
 ## Step 2: Remove and Sort Duplicates
 GATK4 has a combined tool to mark and sort duplicates called MarkDuplicateSpark tool. The sorts and marks duplicates based on query name and is different from Picard MarkDuplicate tool as it is coordinate sorted. 
