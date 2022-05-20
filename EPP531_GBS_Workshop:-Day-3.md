@@ -60,7 +60,7 @@ Output: sorted and duplicate removed .bam file
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk MarkDuplicatesSpark \
-        -I SRR7774156_sorted_fixed.bam \
+        -I SRR7774156_sorted.bam \
         -M SRR7774156_metrics_dup.txt \
         -O SRR7774156_sorted_dup_reads.bam
 ```
