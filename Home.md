@@ -41,6 +41,10 @@ This course has been designed and will be taught by a group of students, staff, 
 * Tara Rickman, Research Associate, Entomology and Plant Pathology
 * Beant Kapoor, PhD student in Entomology and Plant Pathology
 
+### Guest Instructors
+
+* Bode Olukolu, Assistant Professor, Entomology and Plant Pathology
+* Troy Rowan, Assistant Professor, Animal Science
 
 ## Code of Conduct
 We value the participation of every member of the scientific community and want all attendees to have an enjoyable and fulfilling experience. Accordingly, all attendees are expected to show respect and courtesy to others. Any concerns should be emailed directly to Meg Staton.
@@ -55,6 +59,7 @@ We value the participation of every member of the scientific community and want 
 |9:00 - [Syllabus](https://docs.google.com/document/d/1C1BvlK4PY7khxRTWcluJG3oecmOU3fXRhAho7Xg4Pnk/edit?usp=sharing)|Meg|
 |9:15 - Introduction and [UTIACR Orientation](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing)|Matt|
 |9:30 - [Slides - Intro to GBS and SNP Calling](https://docs.google.com/presentation/d/1qNm-qDBcjEY60IHxf6MTPGeP-Dsnygw7ZzjcMtMcvU8/edit?usp=sharing)|Matt, Lav|
+|Discussion - GBS Licensing|Bode|
 |10:15 - Break||
 |10:30 - [Slides](https://docs.google.com/presentation/d/1JvrFhL_pUGi4UfK_MYaSyGcTRKxGgXUK/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) - Quality Assessment and Trimming|Beant|
 |11:00 - [Lab](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1:-Quality-Assessment-and-Trimming) - Quality Assessment and Trimming|Beant|
