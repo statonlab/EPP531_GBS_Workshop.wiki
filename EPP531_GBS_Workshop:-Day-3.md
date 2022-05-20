@@ -21,10 +21,9 @@ do
 		RGPU=$l
 done
 
-rm -f *.bam
-rename .bam.fix _fixed.bam *.fix
+mv $f.fix ${e}_sorted_rg.bam
 
-for f in `ls *.bam`
+for f in `ls *_rg.bam`
 do
 	samtools index $f
 done
