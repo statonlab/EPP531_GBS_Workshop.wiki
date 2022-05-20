@@ -85,6 +85,7 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSum
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectInsertSizeMetrics \
         INPUT=SRR7774156_sorted_dup_reads.bam \
         OUTPUT=SRR7774156_Insert_metrics.txt \
+        M=0.5 \
         HISTOGRAM_FILE=SRR7774156_Histo_insert_size.pdf
 
 samtools depth -a SRR7774156_sorted_dup_reads.bam > SRR7774156_depth.txt
