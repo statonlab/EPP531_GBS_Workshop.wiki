@@ -35,7 +35,7 @@ Once you are within your Downloads folder, run the following commands:
 mkdir IGV_files
 cd IGV_files
 
-scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/GCF_000208745.1_Criollo_cocoa_genome_V2_genomic.fna .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna .
 ```
 
 ## Copy Gene Annotation
@@ -43,7 +43,7 @@ scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/re
 It is a good idea to copy your genome's annotation file, as a way to contextualize your expression data with the location of the coding sequences:
 
 ```
-scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/GCF_000208745.1_Criollo_cocoa_genome_V2_genomic.gff .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacaoV2_annot_annoted_clean.gff3 .
 ```
 
 ## Copy BAM files
@@ -51,7 +51,7 @@ scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/re
 Finally, we will copy one of the BAM files, and its corresponding index files, to this directory:
 
 ```
-scp <your_username>@sphinx.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analysis/Labs_Tcacao/<your_username>/analysis/3_Read_mapping/SRR7774156_sorted.bam* .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/Labs_Tcacao/<your_username>/analysis/3_Read_mapping/SRR7774156_sorted.bam* .
 ```
 
 # Step 4: Load Data Onto IGV
