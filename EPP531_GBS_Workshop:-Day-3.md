@@ -78,7 +78,7 @@ Output: Merices Datafile and Histogram
 
 ```
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSummaryMetrics \
-        REFERENCE=Theobroma_cacao_criollo_chr.v2.0.fna \
+        R=Theobroma_cacao_criollo_chr.v2.0.fna \
         INPUT=SRR7774156_sorted_dup_reads.bam \
         OUTPUT=SRR7774156_Alignment_metrics.txt
 
