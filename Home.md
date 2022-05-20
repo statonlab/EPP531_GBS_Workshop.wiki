@@ -59,7 +59,7 @@ We value the participation of every member of the scientific community and want 
 |9:15 - Introduction and [UTIACR Orientation](https://docs.google.com/presentation/d/1exKbbO2W8mYisBG-3DMbvAZWMk2_ULXD9Org6KGMAsA/edit?usp=sharing)|Matt|
 |9:30 - [Slides - Intro to GBS and SNP Calling](https://docs.google.com/presentation/d/1qNm-qDBcjEY60IHxf6MTPGeP-Dsnygw7ZzjcMtMcvU8/edit?usp=sharing)|Matt, Lav|
 |10:15 - Break||
-|10:30 - Slides - Quality Assessment and Trimming|Beant|
+|10:30 - [Slides](https://docs.google.com/presentation/d/1JvrFhL_pUGi4UfK_MYaSyGcTRKxGgXUK/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) - Quality Assessment and Trimming|Beant|
 |11:00 - [Lab - Quality Assessment and Trimming](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1:-Quality-Assessment-and-Trimming)|Beant|
 
 ---
