@@ -5,7 +5,7 @@
 mkdir 7_Variant_calling
 cd 7_Variant_calling
 
-# To load Java for Picard Tools
+# To load Java
 spack load /3gzrtef
 
 # To load Samtools
