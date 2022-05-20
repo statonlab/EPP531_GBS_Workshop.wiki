@@ -106,12 +106,13 @@ We will just work on the same two fastq files which we chose for quality inspect
 ```bash
 /pickett_centaur/software/skewer/skewer -t 2 -l 50 -Q 20 SRR7774156* -o SRR7774156
 ```
+
+`SRR7774156_1-trimmed.fastq` and `SRR7774156_2-trimmed.fastq` are your 2 trimmed fastq files.  
+
 So, what do these parameters mean?  
 `-t` stands for number of threads used by this command  
 `-l` stands for minimum length of sequence we want to keep in our analyses    
 `-Q` is the minimum mean quality score (Phred score) of the sequence  
-
-`SRR7774156_1-trimmed.fastq` and `SRR7774156_2-trimmed.fastq` are your 2 trimmed fastq files.
 
 Skewer provides a lot of other parameters. Please take a look at them by using this command -
 ```
