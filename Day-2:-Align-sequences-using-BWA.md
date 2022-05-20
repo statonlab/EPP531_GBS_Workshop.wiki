@@ -39,7 +39,7 @@ bwa mem -t 4 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-
 Let's convert the sam file to bam and sort it, both the tasks in one command -
 ```
 # first load samtools through spack
-spack load spack load samtools@1.9%gcc@8.4.1
+spack load samtools@1.9%gcc@8.4.1
 
 # convert and sort
 samtools view -u SRR7774156_aln.sam | samtools sort -@ 4 -o SRR7774156_sorted.bam
