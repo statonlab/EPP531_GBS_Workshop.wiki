@@ -7,8 +7,15 @@ cd 7_Variant_calling
 
 # To load Java for Picard Tools
 spack load /3gzrtef
-spack load samtools
-ln -s Sample_sorted_dup_reads.bam
+
+# To load Samtools
+spack load /r67soln
+
+# Get the soft link for sorted and duplicate removed BAM file
+ln -s SRR7774156_sorted_dup_reads.bam
+
+# Create a softlink of the Reference Genome
+/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
 ```
 
 ## Step 2: Calling Variant
@@ -22,9 +29,9 @@ Output: Variant_raw.vcf
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \ 
-        -R Reference.fa \
-        -I Sample_sorted_dup_reads.bam \
-        -o Variant_raw.vcf
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -I SRR7774156_sorted_dup_reads.bam \
+        -o SRR7774156_Variant_raw.vcf
 ```
 
 ## Step 3: Extracting SNPs and Indels
@@ -38,17 +45,17 @@ Output: SNP_raw.vcf, Indel_raw.vcf
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
-        -R Reference.fa \
-        -V Variant_raw.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_Variant_raw.vcf \
         -selectType SNP \
-        -o SNP_raw.vcf
+        -o SRR7774156_SNP_raw.vcf
 
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
-        -R Reference.fa \
-        -V Variant_raw.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_Variant_raw.vcf \
         -selectType INDEL \
-        -o Indel_raw.vcf
+        -o SRR7774156_Indel_raw.vcf
 ```
 
 ## Step 4: Filter SNPs and Indels
@@ -62,9 +69,9 @@ Output: SNP_filtered.vcf, Indel_filtered.vcf
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \
-        -R Reference.fa \
-        -V SNP_raw.vcf \
-        -O SNP_filtered.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_SNP_raw.vcf \
+        -O SRR7774156_SNP_filtered.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
@@ -74,9 +81,9 @@ Output: SNP_filtered.vcf, Indel_filtered.vcf
 
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \
-        -R Reference.fa \
-        -V Indel_raw.vcf \
-        -O Indel_filtered.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_Indel_raw.vcf \
+        -O SRR7774156_Indel_filtered.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 200.0" \
         -filter-name "SOR_filter" -filter "SOR > 10.0"
@@ -94,13 +101,13 @@ Output: BR_SNP_filtered.vcf, BR_Indel_filtered.vcf
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         --exclude-filtered \
-        -V SNP_filtered.vcf \
-        -O BR_SNP_filtered.vcf
+        -V SRR7774156_SNP_filtered.vcf \
+        -O SRR7774156_BR_SNP_filtered.vcf
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         --exclude-filtered \
-        -V Indel_filtered.vcf \
-        -O BR_Indel_filtered.vcf
+        -V SRR7774156_Indel_filtered.vcf \
+        -O SRR7774156_BR_Indel_filtered.vcf
 ```
 
 ## Step 6: Base Recalibration
@@ -114,11 +121,11 @@ Output: Recalibration_data.table
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk BaseRecalibrator \
-        -R Reference.fa \
-        -I Sample_sorted_dup_reads.bam \
-        --known-sites BR_SNP_filtered.vcf \
-        --known-sites BR_Indel_filtered.vcf \
-        -O Recalibration_data.table
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -I SRR7774156_sorted_dup_reads.bam \
+        --known-sites SRR7774156_BR_SNP_filtered.vcf \
+        --known-sites SRR7774156_BR_Indel_filtered.vcf \
+        -O SRR7774156_Recalibration_data.table
 ```
 ## Step 7: Apply Base Recalibration
 Recalibrate BAM file for variant calling
@@ -131,10 +138,10 @@ Output: BR_reads.bam
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk ApplyBQSR \
-        -R Reference.fa \
-        -I Sample_sorted_dup_reads.bam \
-        -bqsr Recalibration_data.table \
-        -O BR_reads.bam 
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -I SRR7774156_sorted_dup_reads.bam \
+        -bqsr SRR7774156_Recalibration_data.table \
+        -O SRR7774156_BR_reads.bam 
 ```
 
 ## Step 8: Variant Calling
@@ -147,9 +154,9 @@ Output: BR_Variant_raw.vcf
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \
-        -R Reference.fa \
-        -I BR_reads.bam \
-        -o BR_Variant_raw.vcf
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -I SRR7774156_BR_reads.bam \
+        -o SRR7774156_BR_Variant_raw.vcf
 ```
 
 ## Step 9: Re-extract SNPs and Indels
@@ -161,15 +168,15 @@ Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
-        -R Reference.fa \
-        -V BR_Variant_raw.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_BR_Variant_raw.vcf \
         -selectType SNP \
-        -o BR_SNP_raw.vcf
+        -o SRR7774156_BR_SNP_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
-        -R Reference.fa \
-        -V BR_Variant_raw.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_BR_Variant_raw.vcf \
         -selectType INDEL \
-        -o BR_Indels_raw.vcf
+        -o SRR7774156_BR_Indels_raw.vcf
 ```
 
 ## Step 10: Re-filter SNPs and Indels
@@ -181,9 +188,9 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \       
-        -R Reference.fa \
-        -V BR_SNP_raw.vcf \
-        -O SNP_Filtered_Final.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_BR_SNP_raw.vcf \
+        -O SRR7774156_SNP_Filtered_Final.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
@@ -192,9 +199,9 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
         -filter-name "ReadPosRankSum_filter" -filter "ReadPosRankSum < -8.0"
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \        
-        -R Reference.fa \
-        -V BR_Indels_raw.vcf \
-        -O Indel_Filtered_Final.vcf \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V SRR7774156_BR_Indels_raw.vcf \
+        -O SRR7774156_Indel_Filtered_Final.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 200.0" \
         -filter-name "SOR_filter" -filter "SOR > 10.0"
