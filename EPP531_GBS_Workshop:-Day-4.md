@@ -18,7 +18,7 @@ ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filt
 ln -s /pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
 
 # Prepare Reference for GATK
-/pickett_centaur/software/gatk-4.2.6.1/gatk-launch CreateSequenceDictionary -R Theobroma_cacao_criollo_chr.v2.0.fna
+/pickett_centaur/software/gatk-4.2.6.1/gatk CreateSequenceDictionary -R Theobroma_cacao_criollo_chr.v2.0.fna
 samtools faidx Theobroma_cacao_criollo_chr.v2.0.fna
 ```
 
