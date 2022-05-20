@@ -12,10 +12,10 @@ spack load /3gzrtef
 spack load /r67soln
 
 # Get the soft link for sorted and duplicate removed BAM file
-ln -s ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774156_sorted_dup_reads.bam
+ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774156_sorted_dup_reads.bam
 
 # Create a softlink of the Reference Genome
-/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
+ln -s /pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
 ```
 
 ## Step 2: Calling Variant
