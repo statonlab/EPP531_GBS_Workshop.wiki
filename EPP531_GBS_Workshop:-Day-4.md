@@ -160,7 +160,7 @@ Output: BR_Variant_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -I SRR7774156_BR_reads.bam \
-        -o SRR7774156_BR_Variant_raw.vcf
+        -O SRR7774156_BR_Variant_raw.vcf
 ```
 
 ## Step 9: Re-extract SNPs and Indels
@@ -175,12 +175,12 @@ Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V SRR7774156_BR_Variant_raw.vcf \
         -selectType SNP \
-        -o SRR7774156_BR_SNP_raw.vcf
+        -O SRR7774156_BR_SNP_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V SRR7774156_BR_Variant_raw.vcf \
         -selectType INDEL \
-        -o SRR7774156_BR_Indels_raw.vcf
+        -O SRR7774156_BR_Indels_raw.vcf
 ```
 
 ## Step 10: Re-filter SNPs and Indels
