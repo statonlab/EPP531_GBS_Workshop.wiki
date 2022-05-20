@@ -45,7 +45,7 @@ spack load /r67soln
 ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774156_sorted.bam
 
 # Create a softlink of the Reference Genome
-/pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
+ln -s /pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
 ```
 ## Step 2: Remove and Sort Duplicates
 GATK4 has a combined tool to mark and sort duplicates called MarkDuplicateSpark tool. The sorts and marks duplicates based on query name and is different from Picard MarkDuplicate tool as it is coordinate sorted. 
