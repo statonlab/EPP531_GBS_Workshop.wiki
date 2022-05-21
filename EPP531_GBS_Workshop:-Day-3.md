@@ -81,11 +81,43 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSum
         INPUT=SRR7774156_sorted_dup_reads.bam \
         OUTPUT=SRR7774156_Alignment_metrics.txt
 
-java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectInsertSizeMetrics \
-        INPUT=SRR7774156_sorted_dup_reads.bam \
-        OUTPUT=SRR7774156_Insert_metrics.txt \
-        M=0.5 \
-        HISTOGRAM_FILE=SRR7774156_Histo_insert_size.pdf
-
 samtools depth -a SRR7774156_sorted_dup_reads.bam > SRR7774156_depth.txt
+```
+
+## Step 4: Make Variant Calling Directory
+```
+mkdir 7_Variant_calling
+cd 7_Variant_calling
+
+# To load Java
+spack load /3gzrtef
+
+# To load Samtools
+spack load /r67soln
+
+# Get the soft link for sorted and duplicate removed BAM file
+ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774156_sorted_dup_reads.bam
+
+# Create a softlink of the Reference Genome
+ln -s /pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
+
+# Prepare Reference for GATK
+/pickett_centaur/software/gatk-4.2.6.1/gatk CreateSequenceDictionary -R Theobroma_cacao_criollo_chr.v2.0.fna
+samtools faidx Theobroma_cacao_criollo_chr.v2.0.fna
+```
+
+## Step 5: Calling Variant
+The first time we call variants to use it as an input for "Base Recalibration"
+
+Usage:
+
+Input: Sample_sorted_dup_reads.bam; Reference Genome
+
+Output: Variant_raw.vcf
+
+```
+/pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \ 
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -I SRR7774156_sorted_dup_reads.bam \
+        -O SRR7774156_Variant_raw.vcf
 ```
