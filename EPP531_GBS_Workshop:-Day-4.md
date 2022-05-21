@@ -51,14 +51,14 @@ Output: SNP_raw.vcf, Indel_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V SRR7774156_Variant_raw.vcf \
-        -selectType SNP \
+        -select-type SNP \
         -O SRR7774156_SNP_raw.vcf
 
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V SRR7774156_Variant_raw.vcf \
-        -selectType INDEL \
+        -select-type INDEL \
         -O SRR7774156_Indel_raw.vcf
 ```
 
@@ -174,12 +174,12 @@ Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V SRR7774156_BR_Variant_raw.vcf \
-        -selectType SNP \
+        -select-type SNP \
         -O SRR7774156_BR_SNP_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V SRR7774156_BR_Variant_raw.vcf \
-        -selectType INDEL \
+        -select-type INDEL \
         -O SRR7774156_BR_Indels_raw.vcf
 ```
 
