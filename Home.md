@@ -64,6 +64,8 @@ We value the participation of every member of the scientific community and want 
 |10:30 - [Slides](https://docs.google.com/presentation/d/1JvrFhL_pUGi4UfK_MYaSyGcTRKxGgXUK/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) - Quality Assessment and Trimming|Beant|
 |11:00 - [Lab](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1:-Quality-Assessment-and-Trimming) - Quality Assessment and Trimming|Beant|
 
+[[Day 1 Homework]]
+
 ---
 
 ### Day 2: Tuesday, May 24
@@ -82,7 +84,7 @@ Goals:
 |10:30 - [Slides - IGV](https://docs.google.com/presentation/d/1D3iVpS3HXmp13k3sLh2jZlCseLrFMTkT0anOGz8n84k/edit?usp=sharing)|Matt|
 |11:00 - [[Lab - IGV]]|Matt|
 
-HW: Each student assigned a read set they need to trim and map and obtain mapping statistics, IGV screenshot. 
+[[Day 2 Homework]]
 
 ---
 
