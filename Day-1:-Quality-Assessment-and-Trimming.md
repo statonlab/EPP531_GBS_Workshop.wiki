@@ -75,8 +75,11 @@ ln -s ../1_fastqc_raw_data/results/* .
 ```
 Load `multiqc` module using spack - 
 ```
-spack load py-multiqc@1.7%gcc@8.4.1
+spack load py-multiqc
 ```
+This should work, but if not we can choose a more specific version using the forward slash.
+
+
 Run the program - 
 ```
 multiqc .
