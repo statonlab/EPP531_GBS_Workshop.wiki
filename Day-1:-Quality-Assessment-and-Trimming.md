@@ -17,7 +17,7 @@ Usually, it's a good idea to check some of the files downloaded for sanity check
 ```
 head SRR7774156_1_subset.fastq
 ```
-Now, that we know that these really are GBS sequences, we are ready to our first analysis of this course. The very first that we should on any new data is the quality check. We will run a program called `fastqc`
+Now, that we know that these really are GBS sequences, we are ready to do our first analysis of this course. The very first thing that we should on any new data is the quality check. Therefore, we will run a program called `fastqc`.
 
 ## 1. Running fastqc on raw GBS data
 Now, go to this directory
