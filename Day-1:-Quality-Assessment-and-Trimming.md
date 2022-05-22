@@ -137,7 +137,7 @@ ln -s ../3_skewer/*trimmed.fastq .
 
 # make a results directory and run fastqc
 mkdir results
-fastqc -t 2 -o results *fastq
+fastqc -t 6 -o results *fastq
 ```
 Output will be in the `results` directory. Go to that directory and run `multiqc` there. 
 ```
