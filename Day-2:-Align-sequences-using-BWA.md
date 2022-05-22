@@ -1,5 +1,7 @@
 Welcome to the day 2 of GBS workshop. Today, we will learn how to align our sequences using BWA (Burrows-Wheeler Alignment Tool) to the cacao genome.
 
+## 1. BWA Alignment
+
 Let's go to our personal directories and make a new directory -
 ```bash
 # go to your personal analyses directory
@@ -40,4 +42,13 @@ Run command -
 ```
 bwa mem -t 6 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq | samtools view -bSh |
 samtools sort  -@ 2 -o SRR7774156_sorted.bam
+```
+
+## 2. Adding Read Groups
+Now, that we have created a sorted BAM file, we have to add read groups to this file. There is no formal definition of what a 'read group' is, however in practice this term refers to a set of reads that are generated from a single run of a sequencing instrument.  
+
+Some programs require read groups to be present in the BAM files. Let's make a new directory -
+```
+cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
+mkdir 6_add_read_groups
 ```
