@@ -5,7 +5,8 @@ Take your assigned read set (see below).
 2. On centaur, create a new directory: `/pickett_shared/teaching/EPP531_May2022/analyses/yourusername-hw`
 3. Inside that directory, symbolically link to the solenopsis read set you have been assigned (see below)
 4. Run fastqc. 
-5. Copy the results back to 
+5. Copy the results (zip and html file) back to `/pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/fastqc`
+6. Email your github wiki page to Meg and Matt (mstaton1@utk.edu and mhuff10@utk.edu)
 
 
 Solenopsis read location: `/pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta`
