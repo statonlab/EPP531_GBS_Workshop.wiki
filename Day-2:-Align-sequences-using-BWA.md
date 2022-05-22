@@ -34,7 +34,7 @@ spack load bwa@0.7.17%gcc@8.4.1
 ```
 Run command -
 ```
-bwa mem -t 4 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq > SRR7774156_aln.sam
+bwa mem -t 6 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq > SRR7774156_aln.sam
 ```
 Let's convert the sam file to bam and sort it, both the tasks in one command -
 ```
