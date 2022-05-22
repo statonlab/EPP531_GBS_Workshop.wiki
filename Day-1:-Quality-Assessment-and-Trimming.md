@@ -41,9 +41,11 @@ ln -s ../../../raw_data/Theobroma_cacao/*subset.fastq .
 ```
 Let's load fastqc program using Spack - 
 ```bash
-spack load fastqc@0.11.9%gcc@8.4.1
+spack load fastqc
 ```
-You can check if the software has been loaded in your environment or not. Using this command - `fastqc -h` It should display the help page of the software. If it does, you are good to go! Now, make a new directory where results of our command will be stored.
+You can check if the software has been loaded in your environment or not. Using this command - `fastqc -h` It should display the help page of the software. If it does, you are good to go! If not, try `spack load fastqc@0.11.9%gcc@8.4.1`. 
+
+Now, make a new directory where results of our command will be stored.
 ```bash
 mkdir results
 ```
