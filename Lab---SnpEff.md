@@ -46,5 +46,6 @@ java -jar /pickett_centaur/software/snpEff/snpEff.jar download -v Solenopsis_inv
 ## Running SnpEff
 
 ```
-java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats EPP531_Lab_SnpEff.csv -s EPP531_Lab_SnpEff.html EPP531_Lab.g.vcf > EPP531_Lab_Anno.g.vcf
+java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats SRR7774156_SNP_SnpEff.csv -s SRR7774156_SNP_SnpEff.html SRR7774156_SNP_filtered.vcf > SRR7774156_SNP_snpEff.vcf
+java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats SRR7774156_Indel_SnpEff.csv -s SRR7774156_Indel_SnpEff.html SRR7774156_Indel_filtered.vcf > SRR7774156_Indel_snpEff.vcf
 ```
