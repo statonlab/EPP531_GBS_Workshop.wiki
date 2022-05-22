@@ -51,7 +51,7 @@ mkdir results
 ```
 Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one fastq file -
 ```bash
-fastqc -t 2 -o results SRR7774156_1_subset.fastq
+fastqc -t 6 -o results SRR7774156_1_subset.fastq
 ```
 This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
 ```
