@@ -52,3 +52,18 @@ Some programs require read groups to be present in the BAM files. Let's make a n
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
 mkdir 6_add_read_groups
 ```
+Soft link the sorted BAM files -
+```
+ln -s ../5_bwa/*bam .
+```
+Run command on your sample file -
+```
+java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
+                AddOrReplaceReadGroups \
+                I=SRR7774156_sorted.bam \
+                O=SRR7774156_read_groups.bam \
+                RGSM=SRR7774156 \
+                RGLB=SRR7774156 \
+                RGPL=illumina \
+                RGPU=@1/1
+```
