@@ -32,15 +32,12 @@ We are ready to run bwa now. Load it using Spack -
 ```bash
 spack load bwa@0.7.17%gcc@8.4.1
 ```
+BWA will generate a SAM file. We can simultaneously convert it to a sorted BAM file using SAMtools. Let's also load that through spack.
+```
+spack load samtools@1.9%gcc@8.4.1
+```
 Run command -
 ```
-bwa mem -t 6 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq > SRR7774156_aln.sam
-```
-Let's convert the sam file to bam and sort it, both the tasks in one command -
-```
-# first load samtools through spack
-spack load samtools@1.9%gcc@8.4.1
-
-# convert and sort
-samtools view -u SRR7774156_aln.sam | samtools sort -@ 4 -o SRR7774156_sorted.bam
+bwa mem -t 6 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq | samtools view -bSh |
+samtools sort  -@ 2 -o SRR7774156_sorted.bam
 ```
