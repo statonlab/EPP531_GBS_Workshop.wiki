@@ -12,17 +12,18 @@ Solenopsis read location: `/pickett_shared/teaching/EPP531_May2022/raw_data/Sole
 
 Assignments:
 
-| -- | -- | -- | 
-| Holly Brabazon | SRR6922399 | MS |
-| Allyson Dekovitch | SRR6922276 | MS |
-| Trinity Hamm | SRR6922354 | MS |
-| Madison Henniger | SRR6922194 | Alejandra |
-| Leif Majeres | SRR6922241 | Alejandra |
-| Ana Beatrice Raffo Caiado | SRR6922233 | Alejandra |
-| Ruwaa Mohamed | SRR6922276 | El Recreo |
-| Sonia Moisa | SRR6922291 | El Recreo |
-| Corey Day | SRR6922278 | El Recreo |
-| Marcin Nowicki | SRR6922148 | GA |
-| Taylor Seah | SRR6922294 | GA |
-| Instructor | SRR6922306 | GA |
+|**Person**|**Read Accession**|**Location**|
+|:-|:-|:-|
+|Holly Brabazon | SRR6922399 | MS |
+|Allyson Dekovitch | SRR6922276 | MS |
+|Trinity Hamm | SRR6922354 | MS |
+|Madison Henniger | SRR6922194 | Alejandra |
+|Leif Majeres | SRR6922241 | Alejandra |
+|Ana Beatrice Raffo Caiado | SRR6922233 | Alejandra |
+|Ruwaa Mohamed | SRR6922276 | El Recreo |
+|Sonia Moisa | SRR6922291 | El Recreo |
+|Corey Day | SRR6922278 | El Recreo |
+|Marcin Nowicki | SRR6922148 | GA |
+|Taylor Seah | SRR6922294 | GA |
+|Instructor | SRR6922306 | GA |
 
