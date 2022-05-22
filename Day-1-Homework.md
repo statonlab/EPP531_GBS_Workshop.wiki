@@ -1,4 +1,3 @@
-Take your assigned read set (see below).
 
 1. Create a github account and a new repo called EPP 531
 2. Start your homework documentation on the wiki page for your new repo, and document all your homework tasks
