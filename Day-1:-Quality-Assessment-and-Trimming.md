@@ -132,7 +132,7 @@ We will just work on the same two fastq files which we chose for quality inspect
 /pickett_centaur/software/skewer/skewer -t 6 -l 50 -Q 20 SRR7774156* -o SRR7774156
 ```
 
-`SRR7774156-trimmed-pair1.fastq` and `SRR7774156-trimmed-pair2.fastq` are your 2 trimmed fastq files.  
+`SRR7774156-trimmed-pair1.fastq` and `SRR7774156-trimmed-pair2.fastq` are my 2 trimmed fastq files. 
 
 So, what do these parameters mean?  
 `-t` stands for number of threads used by this command  
