@@ -86,8 +86,8 @@ samtools depth -a SRR7774156_sorted_dup_reads.bam > SRR7774156_depth.txt
 
 ## Step 4: Make Variant Calling Directory
 ```
-mkdir 7_Variant_calling
-cd 7_Variant_calling
+mkdir 8_Variant_calling
+cd 8_Variant_calling
 
 # To load Java
 spack load /3gzrtef
