@@ -127,7 +127,7 @@ Soft link the raw data files -
 ```
 ln -s ../../../raw_data/Theobroma_cacao/*subset.fastq .
 ```
-We will just work on the same two fastq files which we chose for quality inspection. Skewer is installed locally on Centaur therefore, we won't have to use Spack to load it this time. I will run skewer on my file like this, you should use your own fastqc file -
+We will just work on the same two fastq files which we chose for quality inspection. Skewer is installed locally on Centaur therefore, we won't have to use Spack to load it this time. I will run skewer on my file like this, you should use your own fastq file -
 ```bash
 /pickett_centaur/software/skewer/skewer -t 6 -l 50 -Q 20 SRR7774156_1_subset.fastq SRR7774156_2_subset.fastq -o SRR7774156 >& SRR7774156.trim_output
 ```
