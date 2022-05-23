@@ -51,7 +51,7 @@ mkdir results
 ```
 
 Since we have 12 people in this workshop, it would be fun if every one would work on different fastq files. Here is a list of the individuals and samples -
-|**Person**|**Read Accession**|
+|**Person**|**Forward read**|**Reverse read**|
 |:-|:-|:-|
 |Holly Brabazon | SRR7774156_1_subset.fastq | SRR7774156_2_subset.fastq |
 |Allyson Dekovitch | SRR7774157_1_subset.fastq | SRR7774157_2_subset.fastq |
@@ -65,9 +65,9 @@ Since we have 12 people in this workshop, it would be fun if every one would wor
 |Marcin Nowicki | SRR7774218_1_subset.fastq | SRR7774218_2_subset.fastq |
 |Taylor Seah | SRR7774225_1_subset.fastq | SRR7774225_2_subset.fastq |
 
-Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one fastq file -
+Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one forward read fastq file -
 ```bash
-fastqc -t 6 -o results <your_file.fastq>
+fastqc -t 6 -o results SRRXXXX_1_subset.fastq
 ```
 This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
 ```
