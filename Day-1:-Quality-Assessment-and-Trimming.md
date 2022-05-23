@@ -49,18 +49,38 @@ Now, make a new directory where results of our command will be stored.
 ```bash
 mkdir results
 ```
+
+Since we have 12 people in this workshop, it would be fun if every one would work on different fastq files. Here is a list of the individuals and samples -
+|**Person**|**Read Accession**|
+|:-|:-|:-|
+|Holly Brabazon | SRR7774156_1_subset.fastq | SRR7774156_2_subset.fastq |
+|Allyson Dekovitch | SRR7774157_1_subset.fastq | SRR7774157_2_subset.fastq |
+|Trinity Hamm | SRR7774160_1_subset.fastq | SRR7774160_2_subset.fastq |
+|Madison Henniger | SRR7774161_1_subset.fastq | SRR7774161_2_subset.fastq |
+|Leif Majeres | SRR7774162_1_subset.fastq | SRR7774162_2_subset.fastq |
+|Ana Beatrice Raffo Caiado | SRR7774163_1_subset.fastq | SRR7774163_2_subset.fastq |
+|Ruwaa Mohamed | SRR7774164_1_subset.fastq | SRR7774164_2_subset.fastq |
+|Sonia Moisa | SRR7774165_1_subset.fastq | SRR7774165_2_subset.fastq |
+|Corey Day | SRR7774168_1_subset.fastq | SRR7774168_2_subset.fastq |
+|Marcin Nowicki | SRR7774218_1_subset.fastq | SRR7774218_2_subset.fastq |
+|Taylor Seah | SRR7774225_1_subset.fastq | SRR7774225_2_subset.fastq |
+
 Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one fastq file -
 ```bash
-fastqc -t 6 -o results SRR7774156_1_subset.fastq
+fastqc -t 6 -o results <your_file.fastq>
 ```
 This program outputs results in `.html` format. We cannot inspect this file on Centaur, we will have to copy this file to our own personal computers and then view its contents. So, open a new tab in Terminal (Powershell in Windows) and use the following command - 
 ```
-scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/SRR7774156_1_subset_fastqc.html .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/1_fastqc_raw_data/results/fastqc_file.html .
 ```
-**NOTE** - Use your username and path to your file in the above command.
 
 ## 2. Task - run fastqc by yourself
-We ran fastqc on forward reads (`SRR7774156_1_subset.fastq`). Your task is to run the same program on the reverse read (`SRR7774156_2_subset.fastq`).
+We ran fastqc on forward reads. Your task is to run the same program on the reverse read.
+
+At this point, we all have generated fastqc reports on forward and reverse reads. Let's copy all those to one directory so that we can run multiqc on those files -
+```
+/pickett_shared/teaching/EPP531_May2022/analyses/fastqc_reports
+```
 
 ## 3. Running multiqc
 Now, you should have two `.html` files in your `results` directory - `SRR7774156_1_subset_fastqc.html` and `SRR7774156_2_subset_fastqc.html`. We can run one program called `multiqc`. It will aggregate the html files and present the results in a more presentable format. Let's go back to our personal analyses directories and make a new directory there. Keeping separate directories for different analyses is a good practice.
@@ -79,18 +99,18 @@ spack load py-multiqc
 ```
 This should work, but if not we can choose a more specific version using the forward slash.
 
-
+So, let's all go to the common directory `fastqc_reports` and run `multiqc`
 Run the program - 
 ```
 multiqc .
 ```
 It will create a report named `multiqc_report.html` every time it runs. Let's provide a better name to this file -
 ```bash
-mv multiqc_report.html SRR7774156_multiqc.html
+mv multiqc_report.html Cacao_samples_multiqc.html
 ```
 Again, copy this file to your computer and open it -
 ```bash
-scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/2_multiqc_raw_data/SRR7774156_multiqc.html .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/fastqc_reports/Cacao_samples_multiqc.html .
 ```
 Please don't forget to change username and path to your file.
 
