@@ -169,7 +169,7 @@ mv multiqc_report.html SRR7774156_trimmed_multiqc.html
 ```
 Copy this file to your computer and see how many sequences did we lose? Is the mean sequence quality graph better than raw read qc report?
 ```
-scp bkapoor@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/4_quality_check_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/4_quality_check_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
 ```
 
 
