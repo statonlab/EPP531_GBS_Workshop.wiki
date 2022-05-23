@@ -64,6 +64,7 @@ Since we have 12 people in this workshop, it would be fun if every one would wor
 |Corey Day | SRR7774168_1_subset.fastq | SRR7774168_2_subset.fastq |
 |Marcin Nowicki | SRR7774218_1_subset.fastq | SRR7774218_2_subset.fastq |
 |Taylor Seah | SRR7774225_1_subset.fastq | SRR7774225_2_subset.fastq |
+|Delaney Bellis | SRR7774261_1_subset.fastq | SRR7774261_2_subset.fastq |
 
 Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one forward read fastq file -
 ```bash
