@@ -64,7 +64,7 @@ We value the participation of every member of the scientific community and want 
 |10:30 - [Slides](https://docs.google.com/presentation/d/1JvrFhL_pUGi4UfK_MYaSyGcTRKxGgXUK/edit?usp=sharing&ouid=105960712942671410972&rtpof=true&sd=true) - Quality Assessment and Trimming|Beant|
 |11:00 - [Lab](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/Day-1:-Quality-Assessment-and-Trimming) - Quality Assessment and Trimming|Beant|
 
-[Day 1 Quality Assessment and Trimming Lecture and Lab](https://drive.google.com/file/d/1J-S1cdxJqdDYbHDCgktf1O5SNcOiN3Ab/view?usp=sharing)
+[Day 1 Quality Assessment and Trimming Lecture and Lab](https://drive.google.com/file/d/1J-S1cdxJqdDYbHDCgktf1O5SNcOiN3Ab/view?usp=sharing)  
 [[Day 1 Homework]]
 
 ---
