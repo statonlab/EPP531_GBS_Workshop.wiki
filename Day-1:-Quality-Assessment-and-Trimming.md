@@ -84,36 +84,20 @@ At this point, we all have generated fastqc reports on forward and reverse reads
 ```
 
 ## 3. Running multiqc
-Now, you should have two `.html` files in your `results` directory - `SRR7774156_1_subset_fastqc.html` and `SRR7774156_2_subset_fastqc.html`. We can run one program called `multiqc`. It will aggregate the html files and present the results in a more presentable format. Let's go back to our personal analyses directories and make a new directory there. Keeping separate directories for different analyses is a good practice.
-```bash
-cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
-mkdir 2_multiqc_raw_data
-cd 2_multiqc_raw_data
+So, we created fastqc reports for our samples, let's put those into one common directory so that we can run multiqc on it. Here is the code for that -
 ```
-Soft link the fastqc output files here -
-```bash
-ln -s ../1_fastqc_raw_data/results/* .
+# go to the results directory of fastqc reports and use this code
+cp * ../../../fastqc_reports/
 ```
-Load `multiqc` module using spack - 
+It's time to run multiqc on all samples. Let's load it using spack and run it -
 ```
 spack load py-multiqc
-```
-This should work, but if not we can choose a more specific version using the forward slash.
-
-So, let's all go to the common directory `fastqc_reports` and run `multiqc`
-Run the program - 
-```
 multiqc .
 ```
-It will create a report named `multiqc_report.html` every time it runs. Let's provide a better name to this file -
-```bash
-mv multiqc_report.html Cacao_samples_multiqc.html
+It provides a very generic name to the output file so it's good to rename this file to provide a better name.
 ```
-Again, copy this file to your computer and open it -
-```bash
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/fastqc_reports/Cacao_samples_multiqc.html .
+mv multiqc_report.html cacao_multiqc.html
 ```
-Please don't forget to change username and path to your file.
 
 We can see that mean sequence quality score is not that great. Therefore, we will resolve this issue using a program called Skewer.
 
@@ -121,8 +105,8 @@ We can see that mean sequence quality score is not that great. Therefore, we wil
 Skewer is a fast and accurate adapter trimmer for next-generation sequencing paired-end reads. It has several features such as detecting and removing adapter sequences, trimming sequences based on phred quality scores etc. Now, go to your personal analyses directory and make a new directory -
 ```
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
-mkdir 3_skewer
-cd 3_skewer
+mkdir 2_skewer
+cd 2_skewer
 ```
 Soft link the raw data files - 
 ```
@@ -149,12 +133,12 @@ Skewer provides a lot of other parameters. Please take a look at them by using t
 Now that we have trimmed our sequence file, let's check it's quality using fastqc. So, go back to your personal directory and make a new directory -
 ```bash
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
-mkdir 4_fastqc_trimmed_seqs
-cd 4_quality_check_trimmed_seqs/
+mkdir 3_fastqc_trimmed_seqs
+cd 3_quality_check_trimmed_seqs/
 ```
 Soft link the trimmed fastq files to this directory and run fastqc. Since, fastqc is already loaded, we don't have to load it again.
 ```
-ln -s ../3_skewer/*trimmed.fastq .
+ln -s ../2_skewer/*trimmed.fastq .
 
 # make a results directory and run fastqc
 mkdir results
@@ -170,7 +154,7 @@ mv multiqc_report.html SRR7774156_trimmed_multiqc.html
 ```
 Copy this file to your computer and see how many sequences did we lose? Is the mean sequence quality graph better than raw read qc report?
 ```
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/4_quality_check_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/3_quality_check_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
 ```
 
 
