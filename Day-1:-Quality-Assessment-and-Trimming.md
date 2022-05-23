@@ -8,7 +8,7 @@ These GBS sequences were used to analyze the population genomic structure of the
 ```
 /pickett_shared/teaching/EPP531_May2022/raw_data/Theobroma_cacao
 ```
-Let's count the number of fastq files using this command -
+The original data downloaded from NSCBI is really huge. We won't be able to analyze that data in this class. Therefore, we have subsetted the data to a more handle-able (if that's a word) size. Let's count the number of subsetted fastq files using this command -
 ```
 ls -lh *subset.fastq | wc -l
 ```
