@@ -55,7 +55,7 @@ Since we have 12 people in this workshop, it would be fun if every one would wor
 |:-|:-|:-|
 |Holly Brabazon | SRR7774156_1_subset.fastq | SRR7774156_2_subset.fastq |
 |Allyson Dekovitch | SRR7774157_1_subset.fastq | SRR7774157_2_subset.fastq |
-|Trinity Hamm | SRR7774160_1_subset.fastq | SRR7774160_2_subset.fastq |
+|Trinity Hamm | SRR7774172_1_subset.fastq | SRR7774172_2_subset.fastq |
 |Madison Henniger | SRR7774161_1_subset.fastq | SRR7774161_2_subset.fastq |
 |Leif Majeres | SRR7774162_1_subset.fastq | SRR7774162_2_subset.fastq |
 |Ana Beatrice Raffo Caiado | SRR7774163_1_subset.fastq | SRR7774163_2_subset.fastq |
@@ -68,7 +68,6 @@ Since we have 12 people in this workshop, it would be fun if every one would wor
 |Meg Staton | SRR7774169_1_subset.fastq | SRR7774169_2_subset.fastq |
 |Matthew Huff | SRR7774170_1_subset.fastq | SRR7774170_2_subset.fastq |
 |Lav Yadav | SRR7774171_1_subset.fastq | SRR7774171_1_subset.fastq |
-|Beant Kapoor | SRR7774172_1_subset.fastq | SRR7774172_2_subset.fastq |
 
 Let's run the program now. Since, we all are sharing the same computing resource, we will run `fastqc` on just one forward read fastq file -
 ```bash
