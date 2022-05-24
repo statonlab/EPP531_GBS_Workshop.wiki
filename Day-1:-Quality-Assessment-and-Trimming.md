@@ -149,9 +149,9 @@ mkdir results
 spack load fastqc
 fastqc -t 6 -o results *fastq
 ```
-Output will be in the `results` directory. Go to that directory and run `multiqc` there. 
+Output will be in the `results` directory. Go to the directory and let's copy these files to `fastqc_trimmed_data` like this, just like we did yesterday 
 ```
-multiqc .
+cp * ../../../fastqc_trimmed_data/ 
 ```
 Rename the report to give it a better name.
 ```
