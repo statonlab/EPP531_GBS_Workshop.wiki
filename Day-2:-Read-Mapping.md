@@ -32,7 +32,7 @@ ln -s ../2_skewer/*trimmed*fastq .
 
 We are ready to run bwa now. Load it using Spack -
 ```bash
-spack load bwa@0.7.17%gcc@8.4.1
+spack load bwa
 ```
 BWA will generate a SAM file. We can simultaneously convert it to a sorted BAM file using SAMtools. Let's also load that through spack.
 ```
