@@ -57,6 +57,15 @@ samtools flagstat SRR7774156_sorted.bam > SRR7774156_sorted.stats
 
 What % of reads are mapped in your sample?
 
+So,
+
+```
+spack load bc%gcc@8.4.1
+# number of reads in pair1 and pair2 files
+echo $(<trimmed_pair1.fastq> | wc -l)/2 | bc
+# divide this number with the number provided by flagstat, that will be your % mapped reads
+```
+
 ## 2. Adding Read Groups
 Now, that we have created a sorted BAM file, we have to add read groups to this file. There is no formal definition of what a 'read group' is, however in practice this term refers to a set of reads that are generated from a single run of a sequencing instrument.  
 
