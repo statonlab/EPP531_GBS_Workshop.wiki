@@ -59,9 +59,9 @@ Output: sorted and duplicate removed .bam file
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk MarkDuplicatesSpark \
-        -I SRR7774156_sorted.bam \
-        -M SRR7774156_metrics_dup.txt \
-        -O SRR7774156_sorted_dup_reads.bam
+        -I SRR7774171_read_groups.bam \
+        -M SRR7774171_metrics_dup.txt \
+        -O SRR7774171_sorted_dup_reads.bam
 ```
 
 ## Step 3: Alignment Metrices Using Picard
@@ -78,10 +78,10 @@ Output: Merices Datafile and Histogram
 ```
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSummaryMetrics \
         R=Theobroma_cacao_criollo_chr.v2.0.fna \
-        INPUT=SRR7774156_sorted_dup_reads.bam \
-        OUTPUT=SRR7774156_Alignment_metrics.txt
+        INPUT=SRR7774171_sorted_dup_reads.bam \
+        OUTPUT=SRR7774171_Alignment_metrics.txt
 
-samtools depth -a SRR7774156_sorted_dup_reads.bam > SRR7774156_depth.txt
+samtools depth -a SRR7774171_sorted_dup_reads.bam > SRR7774156_depth.txt
 ```
 
 ## Step 4: Make Variant Calling Directory
@@ -118,6 +118,6 @@ Output: Variant_raw.vcf
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \ 
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
-        -I SRR7774156_sorted_dup_reads.bam \
-        -O SRR7774156_Variant_raw.vcf
+        -I SRR7774171_sorted_dup_reads.bam \
+        -O SRR7774171_Variant_raw.vcf
 ```
