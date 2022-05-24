@@ -85,8 +85,8 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSum
 
 ## Step 4: Make Variant Calling Directory
 ```
-mkdir 6_Variant_calling
-cd 6_Variant_calling
+mkdir 7_Variant_calling
+cd 7_Variant_calling
 
 # To load Java
 spack load /3gzrtef
@@ -95,7 +95,7 @@ spack load /3gzrtef
 spack load /r67soln
 
 # Get the soft link for sorted and duplicate removed BAM file
-ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774156_sorted_dup_reads.bam
+ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774171_sorted_dup_reads.bam
 
 # Create a softlink of the Reference Genome
 ln -s /pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
