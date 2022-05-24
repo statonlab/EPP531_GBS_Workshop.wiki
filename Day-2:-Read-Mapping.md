@@ -44,6 +44,13 @@ bwa mem -t 6 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-
 samtools sort  -@ 2 -o SRR7774156_sorted.bam
 ```
 
+Generate stats on the bam file -
+```
+samtools flagstat SRR7774156_sorted.bam > SRR7774156_sorted.stats
+```
+
+What % of reads are mapped in your sample?
+
 ## 2. Adding Read Groups
 Now, that we have created a sorted BAM file, we have to add read groups to this file. There is no formal definition of what a 'read group' is, however in practice this term refers to a set of reads that are generated from a single run of a sequencing instrument.  
 
