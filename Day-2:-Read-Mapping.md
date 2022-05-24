@@ -27,7 +27,7 @@ ln -s ../../../../reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v
 Now, back up one directory and soft link our trimmed sequences from day 1.
 ```bash
 cd ..
-ln -s ../3_skewer/*trimmed*fastq .
+ln -s ../2_skewer/*trimmed*fastq .
 ```
 
 We are ready to run bwa now. Load it using Spack -
