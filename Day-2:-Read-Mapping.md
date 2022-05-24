@@ -8,7 +8,7 @@ Let's go to our personal directories and make a new directory -
 /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
 
 # make a new directory
-mkdir 5_bwa
+mkdir 4_bwa
 ```
 Cacao reference genome has already been downloaded and saved here -
 ```bash
@@ -50,11 +50,11 @@ Now, that we have created a sorted BAM file, we have to add read groups to this 
 Some programs require read groups to be present in the BAM files. Let's make a new directory -
 ```
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
-mkdir 6_add_read_groups
+mkdir 5_add_read_groups
 ```
 Soft link the sorted BAM files -
 ```
-ln -s ../5_bwa/*bam .
+ln -s ../4_bwa/*bam .
 ```
 Run command on your sample file -
 ```
