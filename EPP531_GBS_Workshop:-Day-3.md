@@ -41,7 +41,7 @@ spack load /3gzrtef
 spack load /r67soln
 
 # Create a softlink of the BAM file
-ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/6_Alignment_filter/SRR7774156_sorted.bam
+ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/5_add_read_groups/SRR7774171_read_groups.bam
 
 # Create a softlink of the Reference Genome
 ln -s /pickett_shared/teaching/EPP531_May2022/reference_genome/Theobroma_cacao/Theobroma_cacao_criollo_chr.v2.0.fna
