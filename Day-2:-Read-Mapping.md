@@ -40,8 +40,14 @@ spack load samtools@1.9%gcc@8.4.1
 ```
 Run command -
 ```
-bwa mem -t 6 cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna SRR7774156-trimmed-pair1.fastq SRR7774156-trimmed-pair2.fastq | samtools view -bSh |
-samtools sort  -@ 2 -o SRR7774156_sorted.bam
+bwa mem -t 6 \
+cacao_genome_index/Theobroma_cacao_criollo_chr.v2.0.fna \
+SRR7774156-trimmed-pair1.fastq \
+SRR7774156-trimmed-pair2.fastq \
+| samtools view -bSh \
+| samtools sort  \
+-@ 6 \
+-o SRR7774156_sorted.bam
 ```
 
 Generate stats on the bam file -
