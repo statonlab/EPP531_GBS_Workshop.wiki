@@ -152,6 +152,10 @@ fastqc -t 6 -o results *fastq
 Output will be in the `results` directory. Go to the directory and let's copy these files to `fastqc_trimmed_data` like this, just like we did yesterday 
 ```
 cp * ../../../fastqc_trimmed_data/ 
+
+# run multiqc
+spack load py-multiqc
+multiqc .
 ```
 Rename the report to give it a better name.
 ```
