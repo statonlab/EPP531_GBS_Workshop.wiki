@@ -137,8 +137,8 @@ Skewer provides a lot of other parameters. Please take a look at them by using t
 Now that we have trimmed our sequence file, let's check it's quality using fastqc. So, go back to your personal directory and make a new directory -
 ```bash
 cd /pickett_shared/teaching/EPP531_May2022/analyses/bkapoor
-mkdir 3_fastqc_trimmed_seqs
-cd 3_quality_check_trimmed_seqs/
+mkdir 3_qc_trimmed_seqs
+cd 3_qc_trimmed_seqs/
 ```
 Soft link the trimmed fastq files to this directory and run fastqc. Since, fastqc is already loaded, we don't have to load it again.
 ```
@@ -158,7 +158,7 @@ mv multiqc_report.html SRR7774156_trimmed_multiqc.html
 ```
 Copy this file to your computer and see how many sequences did we lose? Is the mean sequence quality graph better than raw read qc report?
 ```
-scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/3_quality_check_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
+scp <your_username>@centaur.ag.utk.edu:/pickett_shared/teaching/EPP531_May2022/analyses/bkapoor/3_qc_trimmed_seqs/results/SRR7774156_trimmed_multiqc.html .
 ```
 
 
