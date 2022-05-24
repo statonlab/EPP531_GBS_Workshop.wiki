@@ -57,7 +57,7 @@ samtools flagstat SRR7774156_sorted.bam > SRR7774156_sorted.stats
 
 What % of reads are mapped in your sample?
 
-So, BWA does not provide you the actual read mapped %, you will have to get that number using your own calculation
+So,
 
 ```
 spack load bc%gcc@8.4.1
