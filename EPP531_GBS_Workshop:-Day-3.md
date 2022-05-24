@@ -81,7 +81,7 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSum
         INPUT=SRR7774171_sorted_dup_reads.bam \
         OUTPUT=SRR7774171_Alignment_metrics.txt
 
-samtools depth -a SRR7774171_sorted_dup_reads.bam > SRR7774156_depth.txt
+samtools depth -a SRR7774171_sorted_dup_reads.bam > SRR7774171_depth.txt
 ```
 
 ## Step 4: Make Variant Calling Directory
