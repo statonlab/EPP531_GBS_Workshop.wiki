@@ -62,7 +62,7 @@ So,
 ```
 spack load bc%gcc@8.4.1
 # number of reads in pair1 and pair2 files
-echo $(<trimmed_pair1.fastq> | wc -l)/2 | bc
+echo $(cat <trimmed_pair1.fastq> | wc -l)/2 | bc
 # divide this number with the number provided by flagstat, that will be your % mapped reads
 ```
 
