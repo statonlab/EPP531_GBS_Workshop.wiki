@@ -31,8 +31,8 @@ done
 
 ## Step 1: Make Alignment Filtering Directory
 ```
-mkdir 7_Alignment_filter
-cd 7_Alignment_filter
+mkdir 5_Alignment_filter
+cd 5_Alignment_filter
 
 # To load Java for Picard Tools
 spack load /3gzrtef
@@ -86,8 +86,8 @@ samtools depth -a SRR7774156_sorted_dup_reads.bam > SRR7774156_depth.txt
 
 ## Step 4: Make Variant Calling Directory
 ```
-mkdir 8_Variant_calling
-cd 8_Variant_calling
+mkdir 6_Variant_calling
+cd 6_Variant_calling
 
 # To load Java
 spack load /3gzrtef
