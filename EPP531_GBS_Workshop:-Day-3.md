@@ -88,6 +88,8 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar CollectAlignmentSum
 mkdir 7_Variant_calling
 cd 7_Variant_calling
 
+screen -S var_cal
+
 # To load Java
 spack load /3gzrtef
 
