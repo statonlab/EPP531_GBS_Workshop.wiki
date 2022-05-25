@@ -87,10 +87,10 @@ spack load /3gzrtef
 
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
                 AddOrReplaceReadGroups \
-                I=SRR7774156_sorted.bam \
-                O=SRR7774156_read_groups.bam \
-                RGSM=SRR7774156 \
-                RGLB=SRR7774156 \
+                I=SRR7774171_sorted.bam \
+                O=SRR7774171_read_groups.bam \
+                RGSM=SRR7774171 \
+                RGLB=SRR7774171 \
                 RGPL=illumina \
-                RGPU=@1/1
+                RGPU=@SRR7774171.1
 ```
