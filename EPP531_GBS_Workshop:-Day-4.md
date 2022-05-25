@@ -165,6 +165,27 @@ Output: BR_Variant_raw.vcf
         -ERC GVCF
 ```
 
+## Step 9: Joint Genotyping
+# Merge VCFs
+
+```
+/pickett_centaur/software/gatk-4.2.6.1/gatk GenomicsDBImport \
+         -V SRR.g.vcf.gz \
+         -V SRR.g.vcf.gz \
+         -V SRR.g.vcf.gz \
+         --genomicsdb-workspace-path my_database \
+         -L 20
+```
+
+# Genotype GVCFs
+
+```
+/pickett_centaur/software/gatk-4.2.6.1/gatk GenotypeGVCFs \
+        -R Theobroma_cacao_criollo_chr.v2.0.fna \
+        -V gendb://my_database \
+        -O All_BR_SNP_raw.vcf
+```
+
 ## Step 9: Re-extract SNPs and Indels
 Usage:
 
@@ -175,14 +196,14 @@ Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
-        -V SRR7774156_BR_Variant_raw.vcf \
+        -V All_BR_Variant_raw.vcf \
         -select-type SNP \
-        -O SRR7774156_BR_SNP_raw.vcf
+        -O All_BR_SNP_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk SelectVariants \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
-        -V SRR7774156_BR_Variant_raw.vcf \
+        -V All_BR_Variant_raw.vcf \
         -select-type INDEL \
-        -O SRR7774156_BR_Indels_raw.vcf
+        -O All_BR_Indels_raw.vcf
 ```
 
 ## Step 10: Re-filter SNPs and Indels
@@ -195,8 +216,8 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \       
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
-        -V SRR7774156_BR_SNP_raw.vcf \
-        -O SRR7774156_SNP_Filtered_Final.vcf \
+        -V All_BR_SNP_raw.vcf \
+        -O All_SNP_Filtered_Final.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
@@ -206,8 +227,8 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \        
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
-        -V SRR7774156_BR_Indels_raw.vcf \
-        -O SRR7774156_Indel_Filtered_Final.vcf \
+        -V All_BR_Indels_raw.vcf \
+        -O All_Indel_Filtered_Final.vcf \
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 200.0" \
         -filter-name "SOR_filter" -filter "SOR > 10.0"
