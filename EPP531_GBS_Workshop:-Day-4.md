@@ -183,7 +183,7 @@ Output: BR_Variant_raw.vcf
 /pickett_centaur/software/gatk-4.2.6.1/gatk GenotypeGVCFs \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -V gendb://my_database \
-        -O All_BR_SNP_raw.vcf
+        -O All_BR_Variant_raw.vcf
 ```
 
 ## Step 10: Re-extract SNPs and Indels
