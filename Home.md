@@ -16,7 +16,7 @@ We will host recordings of all classes for anyone who is unable to attend class 
 
 * Day 1: [Part 1 Link](https://drive.google.com/file/d/18Ysc-l-5rCyOWIYq-2hr3kG9cHOxc3eH/view?usp=sharing), [Part 2 Link](https://drive.google.com/file/d/1J-S1cdxJqdDYbHDCgktf1O5SNcOiN3Ab/view?usp=sharing)
 * Day 2: [Link](https://drive.google.com/file/d/1Rc9sDttRDIsDIiJOE7k5JtAWNd-L7cp_/view?usp=sharing)
-* Day 3: [Link]()
+* Day 3: [Link](https://drive.google.com/file/d/1s11juNJK7Nkx9RqhC9Eq-Ekpl45aKv4J/view?usp=sharing)
 
 ## Introduction
 This one-credit course meets for a single week. The overall goal of this section is to teach the importance of Genotyping by Sequencing analysis. Students will learn what GBS is, how to design a GBS analysis, how to go from reads to SNP data, and how to contextualize the SNP data.
