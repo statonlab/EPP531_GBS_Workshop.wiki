@@ -82,6 +82,9 @@ Run command on your sample file -
 ```
 head -n1 /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/3_qc_trimmed_seqs/SRR7774171-trimmed-pair1.fastq | cut -f 1 -d ' '
 
+# To load Java for Picard Tools
+spack load /3gzrtef
+
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
                 AddOrReplaceReadGroups \
                 I=SRR7774156_sorted.bam \
