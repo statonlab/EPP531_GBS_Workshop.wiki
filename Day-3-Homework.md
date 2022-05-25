@@ -5,6 +5,11 @@
 3. In this google sheet paste in your stats from fastqc and flagstat:
 [https://docs.google.com/spreadsheets/d/1RY3Pg278EEPyOH1yyOiZz70zv_gw2YPVS2s-ldeOUyU/edit?usp=sharing](https://docs.google.com/spreadsheets/d/1RY3Pg278EEPyOH1yyOiZz70zv_gw2YPVS2s-ldeOUyU/edit?usp=sharing)
 
+
+**Bonus Challenge:**
+Write a for loop that loops over the Solepnopsis read files and prints the name of the file, then the first line of each file. Put in your wiki.
+
+
 Solenopsis read location: `/pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta`
 Solenopsis genome loation: `/pickett_shared/teaching/EPP531_May2022/raw_data/Solenopsis_invicta/genome`
 
