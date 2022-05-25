@@ -66,7 +66,8 @@ echo $(cat <trimmed_pair1.fastq> | wc -l)/2 | bc
 # divide this number with the number provided by flagstat, that will be your % mapped reads
 ```
 
-2. Adding Read Groups
+## 2. Adding Read Groups
+
 Now, that we have created a sorted BAM file, we have to add read groups to this file. There is no formal definition of what a 'read group' is, however in practice this term refers to a set of reads that are generated from a single run of a sequencing instrument.
 
 Some programs require read groups to be present in the BAM files. Let's make a new directory -
