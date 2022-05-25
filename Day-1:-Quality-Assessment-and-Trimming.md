@@ -58,7 +58,7 @@ Since we have 12 people in this workshop, it would be fun if every one would wor
 |Trinity Hamm | SRR7774172_1_subset.fastq | SRR7774172_2_subset.fastq |
 |Madison Henniger | SRR7774161_1_subset.fastq | SRR7774161_2_subset.fastq |
 |Leif Majeres | SRR7774162_1_subset.fastq | SRR7774162_2_subset.fastq |
-|Ana Beatrice Raffo Caiado | SRR7774163_1_subset.fastq | SRR7774163_2_subset.fastq |
+|Ana Beatrice Raffo Caiado | SRR7774218_1_subset.fastq | SRR7774218_2_subset.fastq |
 |Ruwaa Mohamed | SRR7774164_1_subset.fastq | SRR7774164_2_subset.fastq |
 |Sonia Moisa | SRR7774165_1_subset.fastq | SRR7774165_2_subset.fastq |
 |Corey Day | SRR7774168_1_subset.fastq | SRR7774168_2_subset.fastq |
