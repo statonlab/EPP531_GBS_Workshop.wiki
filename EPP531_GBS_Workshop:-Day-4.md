@@ -163,6 +163,7 @@ Output: BR_Variant_raw.vcf
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -I SRR7774156_BR_reads.bam \
         -O SRR7774156_BR_Variant_raw.vcf
+        -ERC GVCF
 ```
 
 ## Step 9: Re-extract SNPs and Indels
