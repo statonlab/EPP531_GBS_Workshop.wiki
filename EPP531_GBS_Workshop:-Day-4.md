@@ -40,7 +40,13 @@ Output: Variant_raw.vcf
 
 ```
 
-## Step 3: Extracting SNPs and Indels
+## Step 3:Joint Genotyping - Merge VCF
+## Step 4:Genotype the Merged Samples
+
+
+
+
+## Step 5: Extracting SNPs and Indels
 Separate out Indels and SNPs for further processing 
 
 Usage:
@@ -64,7 +70,7 @@ Output: SNP_raw.vcf, Indel_raw.vcf
         -O SRR7774156_Indel_raw.vcf
 ```
 
-## Step 4: Filter SNPs and Indels
+## Step 6: Filter SNPs and Indels
 The filter parameters used here are default recommended by Broad Institute. 
 
 Usage:
@@ -95,7 +101,7 @@ Output: SNP_filtered.vcf, Indel_filtered.vcf
         -filter-name "SOR_filter" -filter "SOR > 10.0"
 ```
 
-## Step 5: Remove Filtered Variants
+## Step 7: Remove Filtered Variants
 Only Keep variants that passed our filter.
 
 Usage:
