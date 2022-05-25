@@ -25,5 +25,5 @@ Sonia Moisa | SRR6922291 | El Recreo
 Corey Day | SRR6922278 | El Recreo
 Marcin Nowicki | SRR6922148 | GA
 Taylor Seah | SRR6922294 | GA
-Instructor | SRR6922306 | GA
+Delaney Bellis | SRR6922306 | GA
 
