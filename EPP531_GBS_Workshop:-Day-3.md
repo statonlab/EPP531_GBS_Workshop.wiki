@@ -41,7 +41,7 @@ spack load /3gzrtef
 spack load /r67soln
 
 # Create a softlink of the BAM file
-ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/5_add_read_groups/SRR7774171_read_groups.bam
+ln -s /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/5_add_read_groups/SRR7774171_read_groups.bam .
 
 # Index your bam file
 samtools index SRR7774171_read_groups.bam
