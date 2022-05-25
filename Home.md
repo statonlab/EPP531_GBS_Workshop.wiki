@@ -12,6 +12,12 @@ For registered students, please review [the syllabus](https://docs.google.com/do
 ## Modality - Zoom/Videos
 We will host recordings of all classes for anyone who is unable to attend class or wishes to review the material at a later time. The recordings of the classes will be posted below.
 
+[Zoom Recordings for EPP 531 Lectures](https://drive.google.com/drive/folders/1lHFQ1rsZv1bmdi4WD8NECKYaDqp5Vud-?usp=sharing)
+
+Day 1: [Part 1 Link](https://drive.google.com/file/d/18Ysc-l-5rCyOWIYq-2hr3kG9cHOxc3eH/view?usp=sharing), [Part 2 Link](https://drive.google.com/file/d/1J-S1cdxJqdDYbHDCgktf1O5SNcOiN3Ab/view?usp=sharing)
+Day 2: [Link](https://drive.google.com/file/d/1Rc9sDttRDIsDIiJOE7k5JtAWNd-L7cp_/view?usp=sharing)
+Day 3: [Link]()
+
 ## Introduction
 This one-credit course meets for a single week. The overall goal of this section is to teach the importance of Genotyping by Sequencing analysis. Students will learn what GBS is, how to design a GBS analysis, how to go from reads to SNP data, and how to contextualize the SNP data.
 
