@@ -166,7 +166,7 @@ Output: BR_Variant_raw.vcf
 ```
 
 ## Step 9: Joint Genotyping
-# Merge VCFs
+## Merge VCFs
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk GenomicsDBImport \
@@ -177,7 +177,7 @@ Output: BR_Variant_raw.vcf
          -L 20
 ```
 
-# Genotype GVCFs
+## Genotype GVCFs
 
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk GenotypeGVCFs \
@@ -186,7 +186,7 @@ Output: BR_Variant_raw.vcf
         -O All_BR_SNP_raw.vcf
 ```
 
-## Step 9: Re-extract SNPs and Indels
+## Step 10: Re-extract SNPs and Indels
 Usage:
 
 Input: BR_Variant_raw.vcf; Reference Genome
@@ -206,7 +206,7 @@ Output: BR_SNP_raw.vcf; BR_Indels_raw.vcf
         -O All_BR_Indels_raw.vcf
 ```
 
-## Step 10: Re-filter SNPs and Indels
+## Step 11: Re-filter SNPs and Indels
 Usage:
 
 Input: BR_SNP_raw.vcf; BR_Indels_raw.vcf; Reference Genome
@@ -234,4 +234,4 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
         -filter-name "SOR_filter" -filter "SOR > 10.0"
 ```
 
-## Step 11: SnpEff (Day 5)
+## Step 12: SnpEff (Day 5)
