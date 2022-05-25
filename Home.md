@@ -106,6 +106,8 @@ Goals:
 |11:00 - [Slides - Introduction to VCF/GVCF Format](https://docs.google.com/presentation/d/1ddfxQdLbh2T5BpsY_rB93EE6Pgntws0c/edit#slide=id.p1) |Matt and Tara|
 
 [[Day 3 Homework]]
+
+
 ---
 
 ### Day 4: Thursday, May 26
