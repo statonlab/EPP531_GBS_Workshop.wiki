@@ -71,10 +71,11 @@ Now, that we have created a sorted BAM file, we have to add read groups to this 
 
 Some programs require read groups to be present in the BAM files. Let's make a new directory -
 
+```
 cd /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav
 mkdir 5_add_read_groups
-Soft link the sorted BAM files -
 
+Soft link the sorted BAM files -
 ln -s ../4_bwa/*bam .
 Run command on your sample file -
 
@@ -91,3 +92,4 @@ java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
                 RGLB=SRR7774171 \
                 RGPL=illumina \
                 RGPU=@SRR7774171.1
+```
