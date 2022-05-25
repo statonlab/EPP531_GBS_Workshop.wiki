@@ -65,32 +65,3 @@ spack load bc%gcc@8.4.1
 echo $(cat <trimmed_pair1.fastq> | wc -l)/2 | bc
 # divide this number with the number provided by flagstat, that will be your % mapped reads
 ```
-
-## 2. Adding Read Groups
-Now, that we have created a sorted BAM file, we have to add read groups to this file. There is no formal definition of what a 'read group' is, however in practice this term refers to a set of reads that are generated from a single run of a sequencing instrument.  
-
-Some programs require read groups to be present in the BAM files. Let's make a new directory -
-```
-cd /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav
-mkdir 5_add_read_groups
-```
-Soft link the sorted BAM files -
-```
-ln -s ../4_bwa/*bam .
-```
-Run command on your sample file -
-```
-head -n1 /pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/3_qc_trimmed_seqs/SRR7774171-trimmed-pair1.fastq | cut -f 1 -d ' '
-
-# To load Java for Picard Tools
-spack load /3gzrtef
-
-java -jar /pickett_centaur/software/picard-2.27.1/picard.jar \
-                AddOrReplaceReadGroups \
-                I=SRR7774171_sorted.bam \
-                O=SRR7774171_read_groups.bam \
-                RGSM=SRR7774171 \
-                RGLB=SRR7774171 \
-                RGPL=illumina \
-                RGPU=@SRR7774171.1
-```
