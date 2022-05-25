@@ -105,6 +105,7 @@ Goals:
 |10:30 - [Lab - First Steps](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/EPP531_GBS_Workshop:-Day-3)|Tara and Lav|
 |11:00 - [Slides - Introduction to VCF/GVCF Format](https://docs.google.com/presentation/d/1ddfxQdLbh2T5BpsY_rB93EE6Pgntws0c/edit#slide=id.p1) |Matt and Tara|
 
+[[Day 3 Homework]]
 ---
 
 ### Day 4: Thursday, May 26
