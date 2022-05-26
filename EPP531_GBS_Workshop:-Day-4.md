@@ -174,7 +174,7 @@ Output: BR_Variant_raw.vcf
          -V SRR.g.vcf.gz \
          -V SRR.g.vcf.gz \
          --genomicsdb-workspace-path my_database \
-         -L 20
+         -L 11
 ```
 
 ## Genotype GVCFs
