@@ -1,8 +1,3 @@
-```
-/pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/7_Variant_calling/All_SNP_Filtered_Final.vcf
-/pickett_shared/teaching/EPP531_May2022/analyses/lavyadav/7_Variant_calling/All_Indel_Filtered_Final.vcf
-
-```
 # Day 4: Variant Calling
 
 ## Step 1: Make Variant Calling Directory
