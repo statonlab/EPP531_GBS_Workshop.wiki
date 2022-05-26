@@ -2,8 +2,8 @@
 
 ## Step 1: Make Variant Calling Directory
 ```
-mkdir 8_Variant_calling
-cd 8_Variant_calling
+mkdir 7_Variant_calling
+cd 7_Variant_calling
 
 # To load Java
 spack load /3gzrtef
