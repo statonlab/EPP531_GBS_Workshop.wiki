@@ -80,9 +80,7 @@ Output: SNP_filtered.vcf, Indel_filtered.vcf
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
-        -filter-name "SOR_filter" -filter "SOR > 4.0" \
-        -filter-name "MQRankSum_filter" -filter "MQRankSum < -12.5" \
-        -filter-name "ReadPosRankSum_filter" -filter "ReadPosRankSum < -8.0"
+        -filter-name "SOR_filter" -filter "SOR > 4.0"
 
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \
@@ -239,9 +237,7 @@ Output: SNP_Filtered_Final.vcf; Indel_Filtered_Final.vcf
         -filter-name "QD_filter" -filter "QD < 2.0" \
         -filter-name "FS_filter" -filter "FS > 60.0" \
         -filter-name "MQ_filter" -filter "MQ < 40.0" \
-        -filter-name "SOR_filter" -filter "SOR > 4.0" \
-        -filter-name "MQRankSum_filter" -filter "MQRankSum < -12.5" \
-        -filter-name "ReadPosRankSum_filter" -filter "ReadPosRankSum < -8.0"
+        -filter-name "SOR_filter" -filter "SOR > 4.0"
 
 /pickett_centaur/software/gatk-4.2.6.1/gatk VariantFiltration \        
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
