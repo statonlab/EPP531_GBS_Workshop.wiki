@@ -190,17 +190,17 @@ This command does joint genotyping.  It will look at the available information f
 ## Merge all chromosome level VCF file using Picard tools 
 ```
 java -jar /pickett_centaur/software/picard-2.27.1/picard.jar GatherVcfs \
-        I=chr1_BR_Variant_raw.vcf \
-        I=chr2_BR_Variant_raw.vcf \
-        I=chr3_BR_Variant_raw.vcf \
-        I=chr4_BR_Variant_raw.vcf \
-        I=chr5_BR_Variant_raw.vcf \
-        I=chr6_BR_Variant_raw.vcf \
-        I=chr7_BR_Variant_raw.vcf \
-        I=chr8_BR_Variant_raw.vcf \
-        I=chr9_BR_Variant_raw.vcf \
-        I=chr10_BR_Variant_raw.vcf \
-        I=chrUn_random_BR_Variant_raw.vcf \
+        I=Chr1_BR_Variant_raw.vcf \
+        I=Chr2_BR_Variant_raw.vcf \
+        I=Chr3_BR_Variant_raw.vcf \
+        I=Chr4_BR_Variant_raw.vcf \
+        I=Chr5_BR_Variant_raw.vcf \
+        I=Chr6_BR_Variant_raw.vcf \
+        I=Chr7_BR_Variant_raw.vcf \
+        I=Chr8_BR_Variant_raw.vcf \
+        I=Chr9_BR_Variant_raw.vcf \
+        I=Chr10_BR_Variant_raw.vcf \
+        I=ChrUn_random_BR_Variant_raw.vcf \
         O=All_merged_final.vcf
 ```
 
