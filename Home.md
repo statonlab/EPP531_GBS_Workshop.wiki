@@ -128,7 +128,7 @@ Goals:
 |10:30 - [Lab - Variant Calling](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/EPP531_GBS_Workshop:-Day-4)|Lav and Matt|
 |11:00 - lcWGS and Imputation|Troy|
 
-HW: Run assigned read set through GATK. Continue documentation. 
+HW: Run assigned read set through GATK HaplotypeCaller (pre-combining the samples). Continue documentation. Put your # of SNPs and # of INDELs before and after filtering in [this sheet](https://docs.google.com/spreadsheets/d/1RY3Pg278EEPyOH1yyOiZz70zv_gw2YPVS2s-ldeOUyU/edit#gid=0). 
 
 ---
 
