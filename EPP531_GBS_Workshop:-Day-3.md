@@ -120,7 +120,7 @@ Input: Sample_sorted_dup_reads.bam; Reference Genome
 Output: Variant_raw.vcf
 
 ```
-/pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \ 
+/pickett_centaur/software/gatk-4.2.6.1/gatk HaplotypeCaller \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
         -I SRR7774171_sorted_dup_reads.bam \
         -O SRR7774171_Variant_raw.vcf
