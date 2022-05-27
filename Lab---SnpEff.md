@@ -45,6 +45,8 @@ java -jar /pickett_centaur/software/snpEff/snpEff.jar download -v Solenopsis_inv
 
 ## Running SnpEff
 
+In your working directory, create `9_SnpEff`.
+
 ```
 java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats All_SNP_SnpEff.csv -s All_SNP_SnpEff.html All_SNP_filtered.vcf > All_SNP_snpEff.vcf
 java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats All_Indel_SnpEff.csv -s All_Indel_SnpEff.html All_Indel_filtered.vcf > All_Indel_snpEff.vcf
@@ -57,7 +59,7 @@ Once your VCF files are ready, you can play round with SnpSift and filter the fi
 ### Filter for features matching two values (Quality and Chromosome)
 
 ```
-cat All_SNP_snpEff.vcf | | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "( QUAL > 30 ) & ( CHROM = 'chr2' )" > snpEffFiltered_qualANDchr2.vcf
+cat All_SNP_snpEff.vcf | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "( QUAL > 30 ) & ( CHROM = 'chr2' )" > snpEffFiltered_qualANDchr2.vcf
 ```
 
 ### Filter for features with a high impact
