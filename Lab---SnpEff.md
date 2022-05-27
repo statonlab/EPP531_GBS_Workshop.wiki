@@ -49,3 +49,25 @@ java -jar /pickett_centaur/software/snpEff/snpEff.jar download -v Solenopsis_inv
 java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats All_SNP_SnpEff.csv -s All_SNP_SnpEff.html All_SNP_filtered.vcf > All_SNP_snpEff.vcf
 java -jar /pickett_centaur/software/snpEff/snpEff.jar eff Theobroma_cacao_criollo -csvStats All_Indel_SnpEff.csv -s All_Indel_SnpEff.html All_Indel_filtered.vcf > All_Indel_snpEff.vcf
 ```
+
+## Optional: Running SnpSift
+
+Once your VCF files are ready, you can play round with SnpSift and filter the files for any features of interest to you.
+
+### Filter for features matching two values (Quality and Chromosome)
+
+```
+cat All_SNP_snpEff.vcf | | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "( QUAL > 30 ) & ( CHROM = 'chr2' )" > snpEffFiltered_qualANDchr2.vcf
+```
+
+### Filter for features with a high impact
+
+```
+cat All_SNP_snpEff.vcf | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "ANN[0].IMPACT has 'HIGH'" > snpEffFiltered_high.vcf
+```
+
+### Filter for features with a moderate impact or nonsense mutations
+
+```
+cat All_SNP_snpEff.vcf | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "( ANN[0].IMPACT has 'HIGH' ) | ( ANN[0].FUNCLASS has 'NONSENSE' )" > snpEffFiltered_highORnonsense.vcf
+```
