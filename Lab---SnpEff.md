@@ -66,8 +66,8 @@ cat All_SNP_snpEff.vcf | | java -jar /pickett_centaur/software/snpEff/SnpSift.ja
 cat All_SNP_snpEff.vcf | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "ANN[0].IMPACT has 'HIGH'" > snpEffFiltered_high.vcf
 ```
 
-### Filter for features with a moderate impact or nonsense mutations
+### Filter for features with a moderate or "modifier" impact
 
 ```
-cat All_SNP_snpEff.vcf | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "( ANN[0].IMPACT has 'HIGH' ) | ( ANN[0].FUNCLASS has 'NONSENSE' )" > snpEffFiltered_highORnonsense.vcf
+cat All_SNP_snpEff.vcf | java -jar /pickett_centaur/software/snpEff/SnpSift.jar filter "( ANN[0].IMPACT has 'MODERATE' ) | ( ANN[0].IMPACT has 'MODIFIER' )" > snpEffFiltered_highORnonsense.vcf
 ```
