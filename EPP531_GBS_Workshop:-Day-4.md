@@ -168,11 +168,11 @@ Output: BR_Variant_raw.vcf
 Here, we merge all the sample vcf files into one. It is recommended to run GenomicsDBImport per chromosome and then combine all the resulting vcf's with picard tools. Here's is an example with Chr1. For and while loop comes in handy here.
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk GenomicsDBImport \
-         -V SRR.g.vcf.gz \
-         -V SRR.g.vcf.gz \
-         -V SRR.g.vcf.gz \
-         --genomicsdb-workspace-path my_database_chr1 \
-         -L chr1
+         -V /pickett_shared/teaching/EPP531_May2022/analyses/gvcf_files/SRR.g.vcf.gz \
+         -V /pickett_shared/teaching/EPP531_May2022/analyses/gvcf_files/SRR.g.vcf.gz \
+         -V /pickett_shared/teaching/EPP531_May2022/analyses/gvcf_files/SRR.g.vcf.gz \
+         --genomicsdb-workspace-path my_database_chrUn_random \
+         -L chrUn_random
 ```
 
 ## Genotype GVCFs
@@ -180,8 +180,8 @@ This command does joint genotyping.  It will look at the available information f
 ```
 /pickett_centaur/software/gatk-4.2.6.1/gatk GenotypeGVCFs \
         -R Theobroma_cacao_criollo_chr.v2.0.fna \
-        -V gendb://my_database_chr1 \
-        -O Chr1_BR_Variant_raw.vcf
+        -V gendb://my_database_chrUn_random \
+        -O ChrUn_random_BR_Variant_raw.vcf
 
 ```
 
