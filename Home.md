@@ -17,6 +17,8 @@ We will host recordings of all classes for anyone who is unable to attend class 
 * Day 1: [Part 1 Link](https://drive.google.com/file/d/18Ysc-l-5rCyOWIYq-2hr3kG9cHOxc3eH/view?usp=sharing), [Part 2 Link](https://drive.google.com/file/d/1J-S1cdxJqdDYbHDCgktf1O5SNcOiN3Ab/view?usp=sharing)
 * Day 2: [Link](https://drive.google.com/file/d/1Rc9sDttRDIsDIiJOE7k5JtAWNd-L7cp_/view?usp=sharing)
 * Day 3: [Link](https://drive.google.com/file/d/1s11juNJK7Nkx9RqhC9Eq-Ekpl45aKv4J/view?usp=sharing)
+* Day 4: [Link](https://drive.google.com/file/d/1Czctg8QtkLDrNBneZxjaYU1xSaUCDSJQ/view?usp=sharing)
+* Day 5: [Link](https://drive.google.com/file/d/1oqdqZj52Qx_-97FZ0it57EX8UEgtvDiV/view?usp=sharing)
 
 ## Introduction
 This one-credit course meets for a single week. The overall goal of this section is to teach the importance of Genotyping by Sequencing analysis. Students will learn what GBS is, how to design a GBS analysis, how to go from reads to SNP data, and how to contextualize the SNP data.
@@ -126,7 +128,7 @@ Goals:
 |:-|:-|
 |9:00 - [Slides - PicardTools/GATK Part 2: Variant Calling and Filtering](https://docs.google.com/presentation/d/1889WgPCICu_kvqvTkX15WijVaeFHAwTJ/edit#slide=id.p1) |Matt, Tara, Lav|
 |10:30 - [Lab - Variant Calling](https://github.com/statonlab/EPP531_GBS_Workshop/wiki/EPP531_GBS_Workshop:-Day-4)|Lav and Matt|
-|11:00 - lcWGS and Imputation|Troy|
+|11:00 - [lcWGS and Imputation](https://drive.google.com/file/d/1qaAN61JasnrqV5MhPSVVb0Tm0MwnvqqB/view?usp=sharing)|Troy|
 
 HW: Run assigned read set through GATK HaplotypeCaller (pre-combining the samples). Continue documentation. Put your # of SNPs and # of INDELs before and after filtering in [this sheet](https://docs.google.com/spreadsheets/d/1RY3Pg278EEPyOH1yyOiZz70zv_gw2YPVS2s-ldeOUyU/edit#gid=0). 
 
